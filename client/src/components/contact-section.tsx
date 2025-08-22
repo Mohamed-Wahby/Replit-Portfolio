@@ -70,7 +70,7 @@ export default function ContactSection() {
     {
       icon: Mail,
       label: "Email",
-      value: "alex.thompson@email.com",
+      value: "mohamed.wahby@email.com",
       color: "bg-blue-accent"
     },
     {

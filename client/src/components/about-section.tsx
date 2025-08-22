@@ -22,7 +22,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             transition={{ duration: 0.6 }}
           >
             <h1 className="text-5xl lg:text-6xl font-bold mb-6" data-testid="text-hero-title">
-              Full Stack <span className="text-blue-accent">Developer</span>
+              Senior Full Stack <span className="text-blue-accent">Developer</span>
             </h1>
             <p className="text-xl mb-8 text-gray-300 leading-relaxed" data-testid="text-hero-description">
               Passionate about creating scalable web applications and delivering exceptional user experiences. 
