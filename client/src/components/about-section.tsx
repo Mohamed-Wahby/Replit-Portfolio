@@ -64,12 +64,52 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           </motion.div>
         </div>
         
-        {/* Stats Section */}
+        {/* Personal Info Section */}
         <motion.div
-          className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20"
+          className="mt-20 bg-white bg-opacity-10 rounded-xl p-8"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
+        >
+          <h3 className="text-2xl font-semibold mb-6 text-center" data-testid="text-personal-info-title">Personal Information</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="flex items-center">
+              <span className="text-2xl mr-3">🏁</span>
+              <div>
+                <p className="font-medium text-gray-200" data-testid="text-nationality-label">Nationality</p>
+                <p className="text-white" data-testid="text-nationality-value">🇩🇪 German</p>
+              </div>
+            </div>
+            <div className="flex items-center">
+              <span className="text-2xl mr-3">🌍</span>
+              <div>
+                <p className="font-medium text-gray-200" data-testid="text-languages-label">Languages</p>
+                <p className="text-white" data-testid="text-languages-value">German, English, Arabic</p>
+              </div>
+            </div>
+            <div className="flex items-center">
+              <span className="text-2xl mr-3">📍</span>
+              <div>
+                <p className="font-medium text-gray-200" data-testid="text-location-label">Location</p>
+                <p className="text-white" data-testid="text-location-value">Cairo, Egypt</p>
+              </div>
+            </div>
+            <div className="flex items-center">
+              <span className="text-2xl mr-3">💼</span>
+              <div>
+                <p className="font-medium text-gray-200" data-testid="text-experience-label">Experience</p>
+                <p className="text-white" data-testid="text-experience-value">5+ Years</p>
+              </div>
+            </div>
+          </div>
+        </motion.div>
+
+        {/* Stats Section */}
+        <motion.div
+          className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.5 }}
         >
           {stats.map((stat, index) => (
             <div key={index} className="text-center">
