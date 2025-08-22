@@ -1,0 +1,94 @@
+import { motion } from "framer-motion";
+
+interface AboutSectionProps {
+  setActiveTab: (tab: string) => void;
+}
+
+export default function AboutSection({ setActiveTab }: AboutSectionProps) {
+  const stats = [
+    { value: "50+", label: "Projects Completed", color: "text-blue-accent" },
+    { value: "5+", label: "Years Experience", color: "text-success" },
+    { value: "25+", label: "Happy Clients", color: "text-warning" },
+    { value: "15+", label: "Technologies", color: "text-blue-accent" },
+  ];
+
+  return (
+    <section className="min-h-screen bg-gradient-to-br from-navy to-navy-light text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+          >
+            <h1 className="text-5xl lg:text-6xl font-bold mb-6" data-testid="text-hero-title">
+              Full Stack <span className="text-blue-accent">Developer</span>
+            </h1>
+            <p className="text-xl mb-8 text-gray-300 leading-relaxed" data-testid="text-hero-description">
+              Passionate about creating scalable web applications and delivering exceptional user experiences. 
+              With 5+ years of experience in modern technologies.
+            </p>
+            <div className="flex space-x-4">
+              <motion.button
+                onClick={() => setActiveTab("projects")}
+                className="bg-blue-accent hover:bg-blue-600 px-6 py-3 rounded-lg font-medium transition-colors duration-200"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                data-testid="button-view-projects"
+              >
+                View Projects
+              </motion.button>
+              <motion.button
+                onClick={() => setActiveTab("contact")}
+                className="border border-white hover:bg-white hover:text-navy px-6 py-3 rounded-lg font-medium transition-all duration-200"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                data-testid="button-get-in-touch"
+              >
+                Get In Touch
+              </motion.button>
+            </div>
+          </motion.div>
+          
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.5 }}
+          >
+            <img 
+              src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+              alt="Professional developer workspace with multiple monitors and code" 
+              className="rounded-xl shadow-2xl w-full h-auto transform hover:scale-105 transition-transform duration-300"
+              data-testid="img-hero-workspace"
+            />
+          </motion.div>
+        </div>
+        
+        {/* Stats Section */}
+        <motion.div
+          className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+        >
+          {stats.map((stat, index) => (
+            <div key={index} className="text-center">
+              <motion.div
+                className={`text-3xl font-bold ${stat.color}`}
+                initial={{ scale: 0 }}
+                animate={{ scale: 1 }}
+                transition={{ duration: 0.5, delay: 0.1 * index }}
+                data-testid={`text-stat-value-${index}`}
+              >
+                {stat.value}
+              </motion.div>
+              <div className="text-gray-300" data-testid={`text-stat-label-${index}`}>
+                {stat.label}
+              </div>
+            </div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}

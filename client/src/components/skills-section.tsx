@@ -1,0 +1,124 @@
+import { motion } from "framer-motion";
+import { useEffect, useState } from "react";
+
+export default function SkillsSection() {
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    setIsVisible(true);
+  }, []);
+
+  const technicalSkills = [
+    { name: "JavaScript / TypeScript", percentage: 95, color: "bg-blue-accent" },
+    { name: "React / Next.js", percentage: 90, color: "bg-blue-accent" },
+    { name: "Node.js / Express", percentage: 88, color: "bg-success" },
+    { name: "Python / Django", percentage: 85, color: "bg-warning" },
+    { name: "MongoDB / PostgreSQL", percentage: 82, color: "bg-blue-accent" },
+  ];
+
+  const tools = [
+    { name: "AWS", icon: "☁️" },
+    { name: "Docker", icon: "🐳" },
+    { name: "Git", icon: "📝" },
+    { name: "Figma", icon: "🎨" },
+    { name: "Redis", icon: "💾" },
+    { name: "Jira", icon: "📋" },
+  ];
+
+  const softSkills = [
+    "Leadership", "Problem Solving", "Communication", 
+    "Agile/Scrum", "Mentoring", "Project Management"
+  ];
+
+  const skillColors = [
+    "bg-blue-accent", "bg-success", "bg-warning", 
+    "bg-purple-500", "bg-red-500", "bg-indigo-500"
+  ];
+
+  return (
+    <section className="min-h-screen bg-gray-50 py-20">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <motion.div
+          className="text-center mb-16"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
+          <h2 className="text-4xl font-bold text-navy mb-4" data-testid="text-skills-title">Skills & Expertise</h2>
+          <p className="text-xl text-gray-600" data-testid="text-skills-subtitle">Technologies and tools I work with</p>
+        </motion.div>
+        
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          {/* Technical Skills */}
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6 }}
+          >
+            <h3 className="text-2xl font-semibold text-navy mb-6" data-testid="text-technical-skills-title">Technical Skills</h3>
+            <div className="space-y-6">
+              {technicalSkills.map((skill, index) => (
+                <div key={index}>
+                  <div className="flex justify-between mb-2">
+                    <span className="font-medium text-navy" data-testid={`text-skill-name-${index}`}>{skill.name}</span>
+                    <span className={`font-medium ${skill.color === "bg-blue-accent" ? "text-blue-accent" : skill.color === "bg-success" ? "text-success" : "text-warning"}`} data-testid={`text-skill-percentage-${index}`}>
+                      {skill.percentage}%
+                    </span>
+                  </div>
+                  <div className="w-full bg-gray-200 rounded-full h-3">
+                    <motion.div
+                      className={`${skill.color} h-3 rounded-full`}
+                      initial={{ width: 0 }}
+                      animate={{ width: isVisible ? `${skill.percentage}%` : 0 }}
+                      transition={{ duration: 2, delay: index * 0.2 }}
+                      data-testid={`bar-skill-${index}`}
+                    />
+                  </div>
+                </div>
+              ))}
+            </div>
+          </motion.div>
+          
+          {/* Tools & Platforms */}
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6 }}
+          >
+            <h3 className="text-2xl font-semibold text-navy mb-6" data-testid="text-tools-title">Tools & Platforms</h3>
+            
+            {/* Technology Icons Grid */}
+            <div className="grid grid-cols-3 gap-6 mb-8">
+              {tools.map((tool, index) => (
+                <motion.div
+                  key={index}
+                  className="text-center p-4 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300"
+                  whileHover={{ y: -2, scale: 1.05 }}
+                  data-testid={`card-tool-${index}`}
+                >
+                  <div className="text-4xl mb-2">{tool.icon}</div>
+                  <p className="font-medium text-navy" data-testid={`text-tool-name-${index}`}>{tool.name}</p>
+                </motion.div>
+              ))}
+            </div>
+            
+            {/* Soft Skills */}
+            <h4 className="text-xl font-semibold text-navy mb-4" data-testid="text-soft-skills-title">Soft Skills</h4>
+            <div className="flex flex-wrap gap-3">
+              {softSkills.map((skill, index) => (
+                <motion.span
+                  key={index}
+                  className={`px-4 py-2 ${skillColors[index]} text-white rounded-full text-sm font-medium`}
+                  whileHover={{ scale: 1.05 }}
+                  data-testid={`tag-soft-skill-${index}`}
+                >
+                  {skill}
+                </motion.span>
+              ))}
+            </div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
