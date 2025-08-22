@@ -70,19 +70,19 @@ export default function ContactSection() {
     {
       icon: Mail,
       label: "Email",
-      value: "mohamed.wahby@email.com",
+      value: "m.wahby26@gmail.com",
       color: "bg-blue-accent"
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+1 (555) 123-4567",
+      value: "+201000925549",
       color: "bg-success"
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "San Francisco, CA",
+      value: "Cairo, Egypt",
       color: "bg-warning"
     }
   ];
