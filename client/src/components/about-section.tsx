@@ -77,7 +77,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               <span className="text-2xl mr-3">🏁</span>
               <div>
                 <p className="font-medium text-gray-200" data-testid="text-nationality-label">Nationality</p>
-                <p className="text-white" data-testid="text-nationality-value">🇩🇪 German</p>
+                <p className="text-white" data-testid="text-nationality-value">🇩🇪 German / 🇪🇬 Egyptian</p>
               </div>
             </div>
             <div className="flex items-center">
