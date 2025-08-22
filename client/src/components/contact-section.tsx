@@ -79,12 +79,6 @@ export default function ContactSection() {
       value: "+201000925549",
       color: "bg-success"
     },
-    {
-      icon: MapPin,
-      label: "Location",
-      value: "Cairo, Egypt",
-      color: "bg-warning"
-    }
   ];
 
   const socialLinks = [
