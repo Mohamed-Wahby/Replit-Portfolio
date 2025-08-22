@@ -66,41 +66,86 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
         
         {/* Personal Info Section */}
         <motion.div
-          className="mt-20 bg-white bg-opacity-10 rounded-xl p-8"
+          className="mt-20 bg-gradient-to-r from-blue-accent/20 to-purple-600/20 backdrop-blur-sm rounded-2xl p-8 border border-white/20 shadow-2xl"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
-          <h3 className="text-2xl font-semibold mb-6 text-center" data-testid="text-personal-info-title">Personal Information</h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="flex items-center">
-              <span className="text-2xl mr-3">🏁</span>
-              <div>
-                <p className="font-medium text-gray-200" data-testid="text-nationality-label">Nationality</p>
-                <p className="text-white" data-testid="text-nationality-value">🇩🇪 German / 🇪🇬 Egyptian</p>
+          <h3 className="text-3xl font-bold mb-8 text-center text-white" data-testid="text-personal-info-title">
+            Personal Information
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <motion.div 
+              className="flex items-center p-4 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
+              whileHover={{ scale: 1.02, y: -2 }}
+              data-testid="card-nationality"
+            >
+              <div className="w-12 h-12 bg-blue-accent/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <span className="text-2xl">🏁</span>
               </div>
-            </div>
-            <div className="flex items-center">
-              <span className="text-2xl mr-3">🌍</span>
-              <div>
-                <p className="font-medium text-gray-200" data-testid="text-languages-label">Languages</p>
-                <p className="text-white" data-testid="text-languages-value">German, English, Arabic</p>
+              <div className="flex-1">
+                <p className="font-semibold text-blue-200 text-sm uppercase tracking-wider mb-1" data-testid="text-nationality-label">
+                  Nationality
+                </p>
+                <p className="text-white text-lg font-medium" data-testid="text-nationality-value">
+                  🇩🇪 German / 🇪🇬 Egyptian
+                </p>
               </div>
-            </div>
-            <div className="flex items-center">
-              <span className="text-2xl mr-3">📍</span>
-              <div>
-                <p className="font-medium text-gray-200" data-testid="text-location-label">Location</p>
-                <p className="text-white" data-testid="text-location-value">Cairo, Egypt</p>
+            </motion.div>
+
+            <motion.div 
+              className="flex items-center p-4 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
+              whileHover={{ scale: 1.02, y: -2 }}
+              data-testid="card-languages"
+            >
+              <div className="w-12 h-12 bg-success/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <span className="text-2xl">🌍</span>
               </div>
-            </div>
-            <div className="flex items-center">
-              <span className="text-2xl mr-3">💼</span>
-              <div>
-                <p className="font-medium text-gray-200" data-testid="text-experience-label">Experience</p>
-                <p className="text-white" data-testid="text-experience-value">5+ Years</p>
+              <div className="flex-1">
+                <p className="font-semibold text-green-200 text-sm uppercase tracking-wider mb-1" data-testid="text-languages-label">
+                  Languages
+                </p>
+                <p className="text-white text-lg font-medium" data-testid="text-languages-value">
+                  German, English, Arabic
+                </p>
               </div>
-            </div>
+            </motion.div>
+
+            <motion.div 
+              className="flex items-center p-4 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
+              whileHover={{ scale: 1.02, y: -2 }}
+              data-testid="card-location"
+            >
+              <div className="w-12 h-12 bg-warning/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <span className="text-2xl">📍</span>
+              </div>
+              <div className="flex-1">
+                <p className="font-semibold text-yellow-200 text-sm uppercase tracking-wider mb-1" data-testid="text-location-label">
+                  Location
+                </p>
+                <p className="text-white text-lg font-medium" data-testid="text-location-value">
+                  Cairo, Egypt
+                </p>
+              </div>
+            </motion.div>
+
+            <motion.div 
+              className="flex items-center p-4 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
+              whileHover={{ scale: 1.02, y: -2 }}
+              data-testid="card-experience"
+            >
+              <div className="w-12 h-12 bg-purple-500/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <span className="text-2xl">💼</span>
+              </div>
+              <div className="flex-1">
+                <p className="font-semibold text-purple-200 text-sm uppercase tracking-wider mb-1" data-testid="text-experience-label">
+                  Experience
+                </p>
+                <p className="text-white text-lg font-medium" data-testid="text-experience-value">
+                  5+ Years
+                </p>
+              </div>
+            </motion.div>
           </div>
         </motion.div>
 
