@@ -124,7 +124,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
                   Education
                 </p>
                 <p className="text-white text-lg font-medium" data-testid="text-education-value">
-                  Master's in Engineering
+                  M.Sc.
                 </p>
               </div>
             </motion.div>
