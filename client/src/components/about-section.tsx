@@ -6,9 +6,9 @@ interface AboutSectionProps {
 
 export default function AboutSection({ setActiveTab }: AboutSectionProps) {
   const stats = [
-    { value: "50+", label: "Projects Completed", color: "text-blue-accent" },
+    { value: "20+", label: "Projects Completed", color: "text-blue-accent" },
     { value: "8+", label: "Years of Experience", color: "text-success" },
-    { value: "25+", label: "Happy Clients", color: "text-warning" },
+    { value: "10+", label: "Happy Clients", color: "text-warning" },
     { value: "15+", label: "Technologies", color: "text-blue-accent" },
   ];
 
