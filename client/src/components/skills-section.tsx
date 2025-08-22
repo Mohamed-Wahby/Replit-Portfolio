@@ -30,6 +30,12 @@ export default function SkillsSection() {
     "Agile/Scrum", "Mentoring", "Project Management"
   ];
 
+  const languages = [
+    { name: "German", level: "Native", flag: "🇩🇪" },
+    { name: "English", level: "Fluent", flag: "🇬🇧" },
+    { name: "Arabic", level: "Fluent", flag: "🇪🇬" }
+  ];
+
   const skillColors = [
     "bg-blue-accent", "bg-success", "bg-warning", 
     "bg-purple-500", "bg-red-500", "bg-indigo-500"
@@ -102,6 +108,20 @@ export default function SkillsSection() {
               ))}
             </div>
             
+            {/* Languages */}
+            <h4 className="text-xl font-semibold text-navy mb-4" data-testid="text-languages-title">Languages</h4>
+            <div className="space-y-3 mb-6">
+              {languages.map((language, index) => (
+                <div key={index} className="flex items-center justify-between p-3 bg-white rounded-lg shadow-sm">
+                  <div className="flex items-center">
+                    <span className="text-2xl mr-3">{language.flag}</span>
+                    <span className="font-medium text-navy" data-testid={`text-language-name-${index}`}>{language.name}</span>
+                  </div>
+                  <span className="text-sm text-gray-600 font-medium" data-testid={`text-language-level-${index}`}>{language.level}</span>
+                </div>
+              ))}
+            </div>
+
             {/* Soft Skills */}
             <h4 className="text-xl font-semibold text-navy mb-4" data-testid="text-soft-skills-title">Soft Skills</h4>
             <div className="flex flex-wrap gap-3">
