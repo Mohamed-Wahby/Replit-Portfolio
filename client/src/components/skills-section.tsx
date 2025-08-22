@@ -31,9 +31,9 @@ export default function SkillsSection() {
   ];
 
   const languages = [
-    { name: "German", level: "Native", flag: "🇩🇪" },
+    { name: "Arabic", level: "Native", flag: "🇪🇬" },
     { name: "English", level: "Fluent", flag: "🇬🇧" },
-    { name: "Arabic", level: "Fluent", flag: "🇪🇬" }
+    { name: "German", level: "Fluent", flag: "🇩🇪" }
   ];
 
   const skillColors = [
