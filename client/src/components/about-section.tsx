@@ -114,6 +114,24 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             <motion.div 
               className="flex items-center p-4 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
               whileHover={{ scale: 1.02, y: -2 }}
+              data-testid="card-education"
+            >
+              <div className="w-12 h-12 bg-indigo-500/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <span className="text-2xl">🎓</span>
+              </div>
+              <div className="flex-1">
+                <p className="font-semibold text-indigo-200 text-sm uppercase tracking-wider mb-1" data-testid="text-education-label">
+                  Education
+                </p>
+                <p className="text-white text-lg font-medium" data-testid="text-education-value">
+                  Master's in Engineering
+                </p>
+              </div>
+            </motion.div>
+
+            <motion.div 
+              className="flex items-center p-4 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
+              whileHover={{ scale: 1.02, y: -2 }}
               data-testid="card-experience"
             >
               <div className="w-12 h-12 bg-purple-500/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
