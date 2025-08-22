@@ -7,7 +7,7 @@ interface AboutSectionProps {
 export default function AboutSection({ setActiveTab }: AboutSectionProps) {
   const stats = [
     { value: "50+", label: "Projects Completed", color: "text-blue-accent" },
-    { value: "5+", label: "Years Experience", color: "text-success" },
+    { value: "8+", label: "Years of Experience", color: "text-success" },
     { value: "25+", label: "Happy Clients", color: "text-warning" },
     { value: "15+", label: "Technologies", color: "text-blue-accent" },
   ];
@@ -85,7 +85,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               </div>
               <div className="flex-1">
                 <p className="font-semibold text-blue-200 text-sm uppercase tracking-wider mb-1" data-testid="text-nationality-label">
-                  Nationality
+                  Nationalities
                 </p>
                 <p className="text-white text-lg font-medium" data-testid="text-nationality-value">
                   🇩🇪 German / 🇪🇬 Egyptian
