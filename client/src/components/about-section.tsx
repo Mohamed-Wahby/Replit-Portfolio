@@ -80,11 +80,11 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               whileHover={{ scale: 1.02, y: -2 }}
               data-testid="card-nationality"
             >
-              <div className="w-12 h-12 bg-blue-accent/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+              <div className="w-12 h-12 bg-emerald-500/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                 <span className="text-2xl">🏁</span>
               </div>
               <div className="flex-1">
-                <p className="font-semibold text-blue-200 text-sm uppercase tracking-wider mb-1" data-testid="text-nationality-label">
+                <p className="font-semibold text-emerald-200 text-sm uppercase tracking-wider mb-1" data-testid="text-nationality-label">
                   Nationalities
                 </p>
                 <p className="text-white text-lg font-medium" data-testid="text-nationality-value">
@@ -98,11 +98,11 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               whileHover={{ scale: 1.02, y: -2 }}
               data-testid="card-languages"
             >
-              <div className="w-12 h-12 bg-success/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+              <div className="w-12 h-12 bg-cyan-500/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                 <span className="text-2xl">🌍</span>
               </div>
               <div className="flex-1">
-                <p className="font-semibold text-green-200 text-sm uppercase tracking-wider mb-1" data-testid="text-languages-label">
+                <p className="font-semibold text-cyan-200 text-sm uppercase tracking-wider mb-1" data-testid="text-languages-label">
                   Languages
                 </p>
                 <p className="text-white text-lg font-medium" data-testid="text-languages-value">
@@ -116,11 +116,11 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               whileHover={{ scale: 1.02, y: -2 }}
               data-testid="card-education"
             >
-              <div className="w-12 h-12 bg-indigo-500/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+              <div className="w-12 h-12 bg-violet-500/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                 <span className="text-2xl">🎓</span>
               </div>
               <div className="flex-1">
-                <p className="font-semibold text-indigo-200 text-sm uppercase tracking-wider mb-1" data-testid="text-education-label">
+                <p className="font-semibold text-violet-200 text-sm uppercase tracking-wider mb-1" data-testid="text-education-label">
                   Education
                 </p>
                 <p className="text-white text-lg font-medium" data-testid="text-education-value">
@@ -134,11 +134,11 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               whileHover={{ scale: 1.02, y: -2 }}
               data-testid="card-experience"
             >
-              <div className="w-12 h-12 bg-purple-500/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+              <div className="w-12 h-12 bg-orange-500/30 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                 <span className="text-2xl">💼</span>
               </div>
               <div className="flex-1">
-                <p className="font-semibold text-purple-200 text-sm uppercase tracking-wider mb-1" data-testid="text-experience-label">
+                <p className="font-semibold text-orange-200 text-sm uppercase tracking-wider mb-1" data-testid="text-experience-label">
                   Experience
                 </p>
                 <p className="text-white text-lg font-medium" data-testid="text-experience-value">
