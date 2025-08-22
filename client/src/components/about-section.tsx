@@ -30,6 +30,15 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             </p>
             <div className="flex space-x-4">
               <motion.button
+                onClick={() => setActiveTab("skills")}
+                className="bg-success hover:bg-green-600 px-6 py-3 rounded-lg font-medium transition-colors duration-200"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                data-testid="button-view-skills"
+              >
+                View Skills
+              </motion.button>
+              <motion.button
                 onClick={() => setActiveTab("projects")}
                 className="bg-blue-accent hover:bg-blue-600 px-6 py-3 rounded-lg font-medium transition-colors duration-200"
                 whileHover={{ scale: 1.05 }}
