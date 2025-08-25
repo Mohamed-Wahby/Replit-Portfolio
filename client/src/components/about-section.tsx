@@ -93,8 +93,8 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               <img 
                 src={profilePhoto}
                 alt="Mohamed Wahby"
-                className="object-cover"
-                style={{ width: '100px', height: '120px' }}
+                className="object-cover object-center"
+                style={{ width: '100px', height: '120px', transform: 'translateY(-1.5px)' }}
               />
             </motion.div>
             <h3 className="text-3xl font-bold text-center text-white" data-testid="text-personal-info-title">
