@@ -85,7 +85,8 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             <motion.img 
               src={profilePhoto}
               alt="Mohamed Wahby"
-              className="w-24 h-24 rounded-full border-4 border-white/30 shadow-lg mb-4"
+              className="w-24 h-24 rounded-full border-4 border-white/30 shadow-lg mb-4 object-cover"
+              style={{ transform: 'scale(1.1)' }}
               initial={{ scale: 0 }}
               animate={{ scale: 1 }}
               transition={{ duration: 0.5, delay: 0.4 }}
