@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import profilePhoto from "@assets/image_1756117180734.png";
 
 interface AboutSectionProps {
   setActiveTab: (tab: string) => void;
@@ -65,10 +66,10 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             transition={{ duration: 0.5 }}
           >
             <img 
-              src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-              alt="Professional developer workspace with multiple monitors and code" 
+              src={profilePhoto} 
+              alt="Mohamed Wahby - Senior Full Stack Developer" 
               className="rounded-xl shadow-2xl w-full h-auto transform hover:scale-105 transition-transform duration-300"
-              data-testid="img-hero-workspace"
+              data-testid="img-hero-profile"
             />
           </motion.div>
         </div>
