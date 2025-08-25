@@ -19,10 +19,10 @@ export default function TimelineSection() {
       side: "right"
     },
     {
-      title: "Frontend Developer",
-      company: "Digital Agency Pro",
+      title: "Software Developer & Tester",
+      company: "dSPACE GmbH",
       period: "2018 - 2020",
-      description: "Built responsive websites and web applications using React, Vue.js, and modern CSS frameworks. Collaborated with design teams to implement pixel-perfect UIs.",
+      description: "Developed Python scripts for autonomous driving scenarios, created data management tools and organizational helpers, implemented automated test scripts with unit testing, and performed manual and exploratory testing.",
       color: "bg-warning",
       side: "left"
     },
