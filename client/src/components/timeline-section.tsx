@@ -30,7 +30,7 @@ export default function TimelineSection() {
       title: "IT / Telecom Engineer",
       company: "Xceedcc",
       period: "2014 - 2015",
-      description: "Started my professional career in Egypt, working on IT and telecommunications systems. Gained foundational experience in network infrastructure and system administration.",
+      description: "Started my professional career working on IT and telecommunications systems. Gained foundational experience in network infrastructure and system administration.",
       color: "bg-gray-400",
       side: "right"
     },
