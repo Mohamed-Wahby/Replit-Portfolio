@@ -66,10 +66,10 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             transition={{ duration: 0.5 }}
           >
             <img 
-              src={profilePhoto} 
-              alt="Mohamed Wahby - Senior Full Stack Developer" 
+              src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+              alt="Professional developer workspace with multiple monitors and code" 
               className="rounded-xl shadow-2xl w-full h-auto transform hover:scale-105 transition-transform duration-300"
-              data-testid="img-hero-profile"
+              data-testid="img-hero-workspace"
             />
           </motion.div>
         </div>
@@ -81,9 +81,20 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
-          <h3 className="text-3xl font-bold mb-8 text-center text-white" data-testid="text-personal-info-title">
-            Personal Information
-          </h3>
+          <div className="flex flex-col items-center mb-8">
+            <motion.img 
+              src={profilePhoto}
+              alt="Mohamed Wahby"
+              className="w-24 h-24 rounded-full border-4 border-white/30 shadow-lg mb-4"
+              initial={{ scale: 0 }}
+              animate={{ scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+              data-testid="img-profile-photo"
+            />
+            <h3 className="text-3xl font-bold text-center text-white" data-testid="text-personal-info-title">
+              Personal Information
+            </h3>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <motion.div 
               className="flex items-center p-4 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
