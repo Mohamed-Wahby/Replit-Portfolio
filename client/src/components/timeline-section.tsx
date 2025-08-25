@@ -35,10 +35,10 @@ export default function TimelineSection() {
       side: "right"
     },
     {
-      title: "Various Internships and Roles",
+      title: "Various Internships",
       company: "Multiple Organizations",
       period: "2010 - 2014",
-      description: "Gained diverse experience through various internships and entry-level positions, building foundational skills and exploring different aspects of technology and engineering.",
+      description: "Gained diverse experience through various internships, building foundational skills and exploring different aspects of technology and engineering.",
       color: "bg-gray-300",
       side: "left"
     }
