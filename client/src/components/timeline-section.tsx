@@ -27,10 +27,10 @@ export default function TimelineSection() {
       side: "left"
     },
     {
-      title: "Junior Developer",
-      company: "WebDev Studio",
-      period: "2017 - 2018",
-      description: "Started my professional journey building websites with HTML, CSS, JavaScript, and PHP. Learned fundamental programming concepts and best practices.",
+      title: "IT / Telecom Engineer",
+      company: "Xceedcc",
+      period: "2014 - 2015",
+      description: "Started my professional career in Egypt, working on IT and telecommunications systems. Gained foundational experience in network infrastructure and system administration.",
       color: "bg-gray-400",
       side: "right"
     }
