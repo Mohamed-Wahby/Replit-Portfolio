@@ -82,16 +82,21 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           transition={{ duration: 0.6, delay: 0.3 }}
         >
           <div className="flex flex-col items-center mb-8">
-            <motion.img 
-              src={profilePhoto}
-              alt="Mohamed Wahby"
-              className="w-25 h-30 rounded-xl border-4 border-white/30 shadow-lg mb-4 object-cover"
-              style={{ width: '100px', height: '120px' }}
+            <motion.div
+              className="rounded-xl border-4 border-white/30 shadow-lg mb-4 overflow-hidden"
+              style={{ width: '97px', height: '117px' }}
               initial={{ scale: 0 }}
               animate={{ scale: 1 }}
               transition={{ duration: 0.5, delay: 0.4 }}
               data-testid="img-profile-photo"
-            />
+            >
+              <img 
+                src={profilePhoto}
+                alt="Mohamed Wahby"
+                className="object-cover"
+                style={{ width: '100px', height: '120px' }}
+              />
+            </motion.div>
             <h3 className="text-3xl font-bold text-center text-white" data-testid="text-personal-info-title">
               Personal Information
             </h3>
