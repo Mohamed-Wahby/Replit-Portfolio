@@ -33,6 +33,14 @@ export default function TimelineSection() {
       description: "Started my professional career in Egypt, working on IT and telecommunications systems. Gained foundational experience in network infrastructure and system administration.",
       color: "bg-gray-400",
       side: "right"
+    },
+    {
+      title: "Various Internships and Roles",
+      company: "Multiple Organizations",
+      period: "2010 - 2014",
+      description: "Gained diverse experience through various internships and entry-level positions, building foundational skills and exploring different aspects of technology and engineering.",
+      color: "bg-gray-300",
+      side: "left"
     }
   ];
 
