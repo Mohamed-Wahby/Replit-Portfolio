@@ -73,7 +73,7 @@ export default function TimelineSection() {
               >
                 {item.side === "left" ? (
                   <>
-                    <div className="flex-1 pr-8 text-right">
+                    <div className="flex-1 pr-8 text-left">
                       <motion.div
                         className="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300"
                         whileHover={{ y: -2 }}
