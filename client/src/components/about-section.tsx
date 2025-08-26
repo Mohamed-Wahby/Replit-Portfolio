@@ -85,9 +85,15 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             <motion.div
               className="rounded-xl border-4 border-white/30 shadow-lg mb-4 overflow-hidden"
               style={{ width: '97px', height: '117px' }}
-              initial={{ scale: 0 }}
-              animate={{ scale: 1 }}
-              transition={{ duration: 0.5, delay: 0.4 }}
+              initial={{ scale: 0, rotateY: 0 }}
+              animate={{ 
+                scale: 1,
+                rotateY: 360
+              }}
+              transition={{ 
+                scale: { duration: 0.5, delay: 0.4 },
+                rotateY: { duration: 8, repeat: Infinity, ease: "linear" }
+              }}
               data-testid="img-profile-photo"
             >
               <img 
