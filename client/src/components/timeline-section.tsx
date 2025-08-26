@@ -25,7 +25,7 @@ export default function TimelineSection() {
           >
             www.fachmedien.de
           </a>{" "}
-          using .NET Core, C#, JavaScript, jQuery, Bootstrap, etc., ensuring responsive and accessible design. Advanced from junior to senior, developing comprehensive internal tools, web services, and REST/SOAP APIs using Django and Python. Implemented data processing solutions with XSLT, XML, and various web technologies to support online publishing operations. Utilized modern development tools including Visual Studio, Git, and Azure DevOps.
+          using .NET Core, C#, JavaScript, jQuery, Bootstrap, etc., ensuring responsive and accessible design. Advanced from junior to senior, developing comprehensive internal tools, web services, and REST/SOAP APIs using Django and Python. Implemented data processing solutions with XSLT, XML, and various web technologies to support online publishing operations. Utilized modern development tools including Visual Studio, Git, SVN, and Azure DevOps.
         </>
       ),
       color: "bg-blue-accent",
