@@ -15,23 +15,36 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
 
   return (
     <section className="min-h-screen bg-gradient-to-br from-navy to-navy-light text-white relative overflow-hidden">
-      {/* Programming Background Animation */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+      {/* Typing Animation */}
+      <div className="absolute top-8 left-4 sm:left-8 pointer-events-none">
         <motion.div
-          className="absolute top-1/2 opacity-15 text-purple-300 font-mono text-lg whitespace-pre"
-          animate={{ 
-            x: [-200, 1400],
-            y: [0, -30, 0, 30, 0],
-            opacity: [0, 0.15, 0.15, 0.15, 0]
-          }}
-          transition={{ 
-            duration: 12, 
-            repeat: Infinity, 
-            ease: "linear",
-            times: [0, 0.1, 0.5, 0.9, 1]
-          }}
+          className="text-green-400 font-mono text-sm opacity-60"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 0.6 }}
+          transition={{ duration: 1, delay: 0.5 }}
         >
-          {'if coding:\n    happiness += 1'}
+          <motion.span
+            initial={{ width: 0 }}
+            animate={{ width: "auto" }}
+            transition={{ duration: 3, delay: 1 }}
+            className="inline-block overflow-hidden whitespace-nowrap"
+          >
+            if coding:
+          </motion.span>
+          <br />
+          <motion.span
+            initial={{ width: 0 }}
+            animate={{ width: "auto" }}
+            transition={{ duration: 2.5, delay: 4 }}
+            className="inline-block overflow-hidden whitespace-nowrap ml-4"
+          >
+            happiness += 1
+          </motion.span>
+          <motion.span
+            className="inline-block w-2 h-5 bg-green-400 ml-1"
+            animate={{ opacity: [1, 0, 1] }}
+            transition={{ duration: 1, repeat: Infinity, delay: 6.5 }}
+          />
         </motion.div>
       </div>
       
