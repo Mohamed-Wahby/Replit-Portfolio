@@ -4,7 +4,7 @@ export default function TimelineSection() {
   const timelineItems = [
     {
       title: "Senior Full-Stack Software Developer",
-      company: "Fachmedien Otto-Schmidt KG, Düsseldorf, Germany",
+      company: "Fachmedien Otto-Schmidt KG, Germany",
       period: "03.2023 - Present",
       description: "Development and co-management of the E-Shop www.fachmedien.de (Dotnet Core, C#, JavaScript, Jquery, Ajax, Cronjobs, HTML, CSS, Bootstrap, Responsive, Barrier-Free, Entity Framework, LINQ, SQL, Databases, SSMS, RegEx, Mailing, MJML, DevExtreme). Web development of internal Tools/Workflows (Python, Django, Rest/Soap API). Use/expansion of interfaces, APIs and web services to external applications related to online publishing.",
       color: "bg-blue-accent",
@@ -12,7 +12,7 @@ export default function TimelineSection() {
     },
     {
       title: "Full-Stack Software Developer",
-      company: "Fachmedien Otto-Schmidt KG, Düsseldorf, Germany",
+      company: "Fachmedien Otto-Schmidt KG, Germany",
       period: "02.2021 - 03.2023",
       description: "Development/optimization of scripts for mass processing of structured data (XSLT, DTD, XML, Xpath, Schematron, Batch). Use of modern development and versioning tools and environments such as Microsoft® Visual Studio, SVN, GIT and Azure® DevOps. Continued development of E-Shop and internal systems using diverse technology stack.",
       color: "bg-success",
