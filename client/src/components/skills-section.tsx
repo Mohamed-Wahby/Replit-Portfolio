@@ -16,6 +16,7 @@ export default function SkillsSection() {
     { name: "JavaScript / jQuery / Ajax", percentage: 85, color: "bg-gradient-to-r from-yellow-500 to-orange-500" },
     { name: "REST / SOAP", percentage: 85, color: "bg-gradient-to-r from-teal-500 to-cyan-500" },
     { name: "XSLT / DTD / XML / XPath", percentage: 80, color: "bg-gradient-to-r from-indigo-500 to-purple-500" },
+    { name: "Others: RegEx / Cron / Windows Batch / ...", percentage: 70, color: "bg-gradient-to-r from-gray-500 to-slate-500" },
   ];
 
   const tools = [
