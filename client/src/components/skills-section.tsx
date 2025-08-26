@@ -9,7 +9,7 @@ export default function SkillsSection() {
   }, []);
 
   const technicalSkills = [
-    { name: ".Net Core / C# / Entity Framework", percentage: 95, color: "bg-blue-accent" },
+    { name: ".Net Core / C# / Entity Framework / LINQ", percentage: 95, color: "bg-blue-accent" },
     { name: "Django / Python", percentage: 90, color: "bg-blue-accent" },
     { name: "Node.js / Express", percentage: 88, color: "bg-success" },
     { name: "JavaScript / TypeScript", percentage: 85, color: "bg-warning" },
