@@ -12,7 +12,7 @@ export default function SkillsSection() {
     { name: ".Net Core / C#", percentage: 95, color: "bg-gradient-to-r from-blue-600 to-indigo-600" },
     { name: "Django / Python", percentage: 90, color: "bg-gradient-to-r from-green-600 to-emerald-600" },
     { name: "Entity Framework / LINQ / SQL / Databases", percentage: 90, color: "bg-gradient-to-r from-purple-600 to-violet-600" },
-    { name: "Node.js / Express", percentage: 88, color: "bg-success" },
+    { name: "HTML / CSS / SCSS", percentage: 88, color: "bg-success" },
     { name: "JavaScript / jQuery / Ajax", percentage: 85, color: "bg-warning" },
   ];
 
