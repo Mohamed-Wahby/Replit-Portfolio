@@ -22,7 +22,7 @@ export default function TimelineSection() {
       title: "Software Developer & Tester",
       company: "dSPACE GmbH, Germany",
       period: "2018 - 2020",
-      description: "Specialized in autonomous driving technology in Germany, developing cutting-edge Python tools for test automation and data management. Led testing initiatives for autonomous vehicle systems and created robust data processing solutions.",
+      description: "Specialized in autonomous driving technology, developing cutting-edge Python tools for test automation and data management. Led testing initiatives for autonomous vehicle systems and created robust data processing solutions.",
       color: "bg-warning",
       side: "left"
     },
