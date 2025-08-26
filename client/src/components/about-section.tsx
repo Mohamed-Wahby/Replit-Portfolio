@@ -92,17 +92,15 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               }}
               transition={{ 
                 scale: { duration: 0.5, delay: 0.4 },
-                rotateY: { duration: 20, repeat: Infinity, ease: "linear" }
+                rotateY: { duration: 15, repeat: Infinity, ease: "linear" }
               }}
               data-testid="img-profile-photo"
             >
-              <motion.img 
+              <img 
                 src={profilePhoto}
                 alt="Mohamed Wahby"
                 className="object-cover object-center"
                 style={{ width: '100px', height: '120px', transform: 'translateY(-4px)' }}
-                animate={{ rotateY: -360 }}
-                transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
               />
             </motion.div>
             <h3 className="text-3xl font-bold text-center text-white" data-testid="text-personal-info-title">
