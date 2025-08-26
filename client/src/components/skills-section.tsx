@@ -16,7 +16,8 @@ export default function SkillsSection() {
     { name: "JavaScript / jQuery / Ajax", percentage: 85, color: "bg-gradient-to-r from-yellow-500 to-orange-500" },
     { name: "REST / SOAP", percentage: 85, color: "bg-gradient-to-r from-teal-500 to-cyan-500" },
     { name: "XSLT / DTD / XML / XPath", percentage: 80, color: "bg-gradient-to-r from-indigo-500 to-purple-500" },
-    { name: "Others: RegEx / Cron / Windows Batch / Matlab / ...", percentage: 70, color: "bg-gradient-to-r from-gray-500 to-slate-500" },
+    { name: "Others: RegEx / Cron / Windows Batch / Matlab", percentage: 70, color: "bg-gradient-to-r from-gray-500 to-slate-500" },
+    { name: "Others in the Software sector", percentage: 50, color: "bg-gradient-to-r from-rose-400 to-pink-400" },
     { name: "Others in the IT / Telecom sectors", percentage: 40, color: "bg-gradient-to-r from-slate-400 to-gray-400" },
   ];
 
