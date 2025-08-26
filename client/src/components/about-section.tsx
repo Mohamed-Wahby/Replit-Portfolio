@@ -8,7 +8,7 @@ interface AboutSectionProps {
 export default function AboutSection({ setActiveTab }: AboutSectionProps) {
   const stats = [
     { value: "20+", label: "Projects Completed", color: "text-blue-accent" },
-    { value: "8+", label: "Years of Experience", color: "text-success" },
+    { value: "10+", label: "Years of Experience", color: "text-success" },
     { value: "6+", label: "Happy Clients", color: "text-warning" },
     { value: "15+", label: "Technologies", color: "text-blue-accent" },
   ];
@@ -27,7 +27,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             </h1>
             <p className="text-xl mb-8 text-gray-300 leading-relaxed" data-testid="text-hero-description">
               Passionate about creating scalable web applications and delivering exceptional user experiences. 
-              With 8+ years of experience in modern technologies and fluent in German, English, and Arabic.
+              With 10+ years of experience in modern technologies and fluent in German, English, and Arabic.
             </p>
             <div className="flex space-x-4">
               <motion.button
@@ -169,7 +169,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
                   Experience
                 </p>
                 <p className="text-white text-lg font-medium" data-testid="text-experience-value">
-                  8+ Years
+                  10+ Years
                 </p>
               </div>
             </motion.div>
