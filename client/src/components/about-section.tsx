@@ -15,7 +15,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
   ];
 
   const [displayText, setDisplayText] = useState("");
-  const fullText = "while coding:\n    happiness ++";
+  const fullText = "while (coding) {\n    happiness++;\n}";
   
   useEffect(() => {
     let currentIndex = 0;
