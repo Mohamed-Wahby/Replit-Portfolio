@@ -6,7 +6,20 @@ export default function TimelineSection() {
       title: "Senior Full-Stack Software Developer",
       company: "Fachmedien Otto-Schmidt KG, Germany",
       period: "2023 - 2025",
-      description: "Led development and management of the E-Shop www.fachmedien.de using .NET Core, C#, JavaScript, jQuery, and Bootstrap, ensuring responsive and accessible design. Developed comprehensive internal tools, web services, and REST/SOAP APIs using Django and Python. Implemented data processing solutions with XSLT, XML, and various web technologies to support online publishing operations.",
+      description: (
+        <>
+          Led development and management of the E-Shop{" "}
+          <a 
+            href="https://www.fachmedien.de" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="text-blue-300 hover:text-blue-100 underline"
+          >
+            www.fachmedien.de
+          </a>{" "}
+          using .NET Core, C#, JavaScript, jQuery, and Bootstrap, ensuring responsive and accessible design. Developed comprehensive internal tools, web services, and REST/SOAP APIs using Django and Python. Implemented data processing solutions with XSLT, XML, and various web technologies to support online publishing operations.
+        </>
+      ),
       color: "bg-blue-accent",
       side: "left"
     },
@@ -14,7 +27,20 @@ export default function TimelineSection() {
       title: "Full-Stack Software Developer",
       company: "Fachmedien Otto-Schmidt KG, Germany",
       period: "2021 - 2023",
-      description: "Contributed to development and management of the E-Shop www.fachmedien.de using .NET Core, C#, and JavaScript technologies. Developed various internal tools and web services using Django, Bootstrap, and XSLT for data processing workflows. Utilized modern development tools including Visual Studio, Git, and Azure DevOps.",
+      description: (
+        <>
+          Contributed to development and management of the E-Shop{" "}
+          <a 
+            href="https://www.fachmedien.de" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="text-blue-300 hover:text-blue-100 underline"
+          >
+            www.fachmedien.de
+          </a>{" "}
+          using .NET Core, C#, and JavaScript technologies. Developed various internal tools and web services using Django, Bootstrap, and XSLT for data processing workflows. Utilized modern development tools including Visual Studio, Git, and Azure DevOps.
+        </>
+      ),
       color: "bg-success",
       side: "right"
     },
