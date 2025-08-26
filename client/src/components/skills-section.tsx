@@ -10,9 +10,9 @@ export default function SkillsSection() {
 
   const technicalSkills = [
     { name: ".Net Core / C# / Entity Framework", percentage: 95, color: "bg-blue-accent" },
-    { name: "React / Next.js", percentage: 90, color: "bg-blue-accent" },
+    { name: "Django / Python", percentage: 90, color: "bg-blue-accent" },
     { name: "Node.js / Express", percentage: 88, color: "bg-success" },
-    { name: "Python / Django", percentage: 85, color: "bg-warning" },
+    { name: "JavaScript / TypeScript", percentage: 85, color: "bg-warning" },
     { name: "MongoDB / PostgreSQL", percentage: 82, color: "bg-blue-accent" },
   ];
 
