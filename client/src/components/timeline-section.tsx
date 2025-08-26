@@ -3,6 +3,14 @@ import { motion } from "framer-motion";
 export default function TimelineSection() {
   const timelineItems = [
     {
+      title: "Senior Full-Stack Developer (Freelancer)",
+      company: "Various Companies",
+      period: "2025 - Present",
+      description: "Providing freelance software development services to various clients, delivering custom web applications, e-commerce solutions, and full-stack development projects. Specializing in modern technologies including React, Node.js, Python, Django, and .NET Core to meet diverse client requirements.",
+      color: "bg-purple-500",
+      side: "left"
+    },
+    {
       title: "Full-Stack Software Developer → Senior Full-Stack Software Developer",
       company: "Fachmedien Otto-Schmidt KG, Germany",
       period: "2021 - 2025",
@@ -21,7 +29,7 @@ export default function TimelineSection() {
         </>
       ),
       color: "bg-blue-accent",
-      side: "left"
+      side: "right"
     },
     {
       title: "Software Developer & Tester",
