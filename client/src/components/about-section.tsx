@@ -55,14 +55,6 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            {/* Typing Animation */}
-            <div className="mb-6">
-              <div className="text-green-400 font-mono text-sm opacity-70 whitespace-pre">
-                {displayText}
-                <span className="animate-pulse">|</span>
-              </div>
-            </div>
-            
             <h1 className="text-5xl lg:text-6xl font-bold mb-6" data-testid="text-hero-title">
               Senior Full Stack <span className="text-blue-accent">Developer</span>
             </h1>
@@ -98,6 +90,14 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               >
                 Get In Touch
               </motion.button>
+            </div>
+            
+            {/* Typing Animation */}
+            <div className="mt-8">
+              <div className="text-green-400 font-mono text-sm opacity-70 whitespace-pre">
+                {displayText}
+                <span className="animate-pulse">|</span>
+              </div>
             </div>
           </motion.div>
           
