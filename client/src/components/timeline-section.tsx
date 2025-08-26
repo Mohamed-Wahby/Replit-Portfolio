@@ -11,7 +11,7 @@ export default function TimelineSection() {
       side: "left"
     },
     {
-      title: "Full-Stack Software Developer → Senior Full-Stack Software Developer",
+      title: "Full-Stack Developer → Senior Full-Stack Developer",
       company: "Fachmedien Otto-Schmidt KG, Germany",
       period: "2021 - 2025",
       description: (
