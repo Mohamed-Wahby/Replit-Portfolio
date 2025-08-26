@@ -14,8 +14,113 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
   ];
 
   return (
-    <section className="min-h-screen bg-gradient-to-br from-navy to-navy-light text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <section className="min-h-screen bg-gradient-to-br from-navy to-navy-light text-white relative overflow-hidden">
+      {/* Programming Background Animation */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        {/* Floating Code Elements */}
+        <motion.div
+          className="absolute top-20 left-10 opacity-10 text-white font-mono text-sm"
+          animate={{ 
+            y: [-20, -60, -20],
+            rotate: [0, 5, 0],
+            opacity: [0.1, 0.3, 0.1]
+          }}
+          transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
+        >
+          {'{ function() { return "Hello World"; } }'}
+        </motion.div>
+        
+        <motion.div
+          className="absolute top-1/3 right-16 opacity-10 text-cyan-300 font-mono text-xs"
+          animate={{ 
+            y: [0, -40, 0],
+            x: [-10, 10, -10],
+            opacity: [0.1, 0.25, 0.1]
+          }}
+          transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 2 }}
+        >
+          {'const dev = new Developer("Mohamed");'}
+        </motion.div>
+        
+        <motion.div
+          className="absolute bottom-1/3 left-1/4 opacity-10 text-green-300 font-mono text-sm"
+          animate={{ 
+            y: [10, -30, 10],
+            rotate: [-2, 2, -2],
+            opacity: [0.1, 0.2, 0.1]
+          }}
+          transition={{ duration: 12, repeat: Infinity, ease: "easeInOut", delay: 4 }}
+        >
+          {'<Component />'}
+        </motion.div>
+        
+        <motion.div
+          className="absolute top-1/2 left-1/6 opacity-10 text-purple-300 font-mono text-xs"
+          animate={{ 
+            y: [-15, -45, -15],
+            x: [5, -5, 5],
+            opacity: [0.1, 0.3, 0.1]
+          }}
+          transition={{ duration: 9, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+        >
+          {'if (coding) { happiness++; }'}
+        </motion.div>
+        
+        <motion.div
+          className="absolute bottom-1/4 right-1/3 opacity-10 text-yellow-300 font-mono text-sm"
+          animate={{ 
+            y: [20, -20, 20],
+            rotate: [1, -1, 1],
+            opacity: [0.1, 0.25, 0.1]
+          }}
+          transition={{ duration: 11, repeat: Infinity, ease: "easeInOut", delay: 3 }}
+        >
+          {'console.log("Building amazing apps");'}
+        </motion.div>
+        
+        {/* Geometric Shapes */}
+        <motion.div
+          className="absolute top-1/4 right-20 w-20 h-20 border border-white/10 rotate-45"
+          animate={{ 
+            rotate: [45, 405, 45],
+            scale: [1, 1.2, 1],
+            opacity: [0.1, 0.2, 0.1]
+          }}
+          transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
+        />
+        
+        <motion.div
+          className="absolute bottom-1/2 left-12 w-12 h-12 bg-blue-400/10 rounded-full"
+          animate={{ 
+            y: [0, -60, 0],
+            scale: [1, 1.5, 1],
+            opacity: [0.1, 0.3, 0.1]
+          }}
+          transition={{ duration: 13, repeat: Infinity, ease: "easeInOut", delay: 2 }}
+        />
+        
+        <motion.div
+          className="absolute top-3/4 right-1/4 w-16 h-16 border-2 border-cyan-400/10 rounded-lg"
+          animate={{ 
+            rotate: [0, 360, 0],
+            y: [-10, -50, -10],
+            opacity: [0.1, 0.25, 0.1]
+          }}
+          transition={{ duration: 14, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+        />
+        
+        <motion.div
+          className="absolute top-1/6 left-1/3 w-8 h-8 bg-green-400/10 transform rotate-45"
+          animate={{ 
+            rotate: [45, 405, 45],
+            x: [-20, 20, -20],
+            opacity: [0.1, 0.2, 0.1]
+          }}
+          transition={{ duration: 16, repeat: Infinity, ease: "easeInOut", delay: 3 }}
+        />
+      </div>
+      
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
