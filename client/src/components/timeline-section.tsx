@@ -5,7 +5,7 @@ export default function TimelineSection() {
     {
       title: "Senior Full-Stack Software Developer",
       company: "Fachmedien Otto-Schmidt KG, Germany",
-      period: "03.2023 - Present",
+      period: "2023 - 2025",
       description: "Development and co-management of the E-Shop www.fachmedien.de (Dotnet Core, C#, JavaScript, Jquery, Ajax, Cronjobs, HTML, CSS, Bootstrap, Responsive, Barrier-Free, Entity Framework, LINQ, SQL, Databases, SSMS, RegEx, Mailing, MJML, DevExtreme). Web development of internal Tools/Workflows (Python, Django, Rest/Soap API). Use/expansion of interfaces, APIs and web services to external applications related to online publishing.",
       color: "bg-blue-accent",
       side: "left"
