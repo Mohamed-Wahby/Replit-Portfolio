@@ -43,7 +43,7 @@ export default function SkillsSection() {
 
   const skillColors = [
     "bg-blue-accent", "bg-success", "bg-warning", 
-    "bg-purple-500", "bg-red-500", "bg-indigo-500"
+    "bg-purple-500", "bg-red-500", "bg-indigo-500", "bg-teal-500"
   ];
 
   return (
