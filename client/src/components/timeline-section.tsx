@@ -13,7 +13,7 @@ export default function TimelineSection() {
     {
       title: "Full-Stack Software Developer",
       company: "Fachmedien Otto-Schmidt KG, Germany",
-      period: "02.2021 - 03.2023",
+      period: "2021 - 2023",
       description: "Development/optimization of scripts for mass processing of structured data (XSLT, DTD, XML, Xpath, Schematron, Batch). Use of modern development and versioning tools and environments such as Microsoft® Visual Studio, SVN, GIT and Azure® DevOps. Continued development of E-Shop and internal systems using diverse technology stack.",
       color: "bg-success",
       side: "right"
