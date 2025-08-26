@@ -22,12 +22,12 @@ export default function SkillsSection() {
   ];
 
   const tools = [
+    { name: "GitHub", icon: "🐙" },
+    { name: "DevOps", icon: "⚙️" },
+    { name: "Visual Studio", icon: "💻" },
+    { name: "SSMS", icon: "🗄️" },
+    { name: "SoapUI", icon: "🧪" },
     { name: "AWS", icon: "☁️" },
-    { name: "Docker", icon: "🐳" },
-    { name: "Git", icon: "📝" },
-    { name: "Figma", icon: "🎨" },
-    { name: "Redis", icon: "💾" },
-    { name: "Jira", icon: "📋" },
   ];
 
   const softSkills = [
