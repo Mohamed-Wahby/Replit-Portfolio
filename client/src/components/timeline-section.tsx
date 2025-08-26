@@ -14,7 +14,7 @@ export default function TimelineSection() {
       title: "Full-Stack Software Developer",
       company: "Fachmedien Otto-Schmidt KG, Germany",
       period: "2021 - 2023",
-      description: "Contributed to development and management of the E-Shop www.fachmedien.de using .NET Core, C#, and JavaScript technologies. Developed and optimized internal tools and web services using Django, Bootstrap, and XSLT for data processing workflows. Utilized modern development tools including Visual Studio, Git, and Azure DevOps.",
+      description: "Contributed to development and management of the E-Shop www.fachmedien.de using .NET Core, C#, and JavaScript technologies. Developed various internal tools and web services using Django, Bootstrap, and XSLT for data processing workflows. Utilized modern development tools including Visual Studio, Git, and Azure DevOps.",
       color: "bg-success",
       side: "right"
     },
