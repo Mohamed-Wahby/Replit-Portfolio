@@ -32,7 +32,7 @@ export default function SkillsSection() {
 
   const softSkills = [
     "Independence", "Self/Quick Learning", "Problem Solving", 
-    "Communication", "Agile/Scrum", "Multilingual", "Multinational"
+    "Communication", "Documentation", "Agile/Scrum", "Multilingual", "Multinational"
   ];
 
   const languages = [
@@ -43,7 +43,7 @@ export default function SkillsSection() {
 
   const skillColors = [
     "bg-blue-accent", "bg-success", "bg-warning", 
-    "bg-purple-500", "bg-red-500", "bg-indigo-500", "bg-teal-500"
+    "bg-purple-500", "bg-red-500", "bg-indigo-500", "bg-teal-500", "bg-pink-500"
   ];
 
   return (
