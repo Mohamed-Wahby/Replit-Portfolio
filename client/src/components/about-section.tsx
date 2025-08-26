@@ -27,7 +27,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           }}
           transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
         >
-          {'{ function() { return "Hello World"; } }'}
+          {'def hello_world():\n    return "Hello World"'}
         </motion.div>
         
         <motion.div
@@ -39,7 +39,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           }}
           transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 2 }}
         >
-          {'const dev = new Developer("Mohamed");'}
+          {'class Developer:\n    def __init__(self, name="Mohamed"):'}
         </motion.div>
         
         <motion.div
@@ -51,7 +51,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           }}
           transition={{ duration: 12, repeat: Infinity, ease: "easeInOut", delay: 4 }}
         >
-          {'<Component />'}
+          {'import React\nfrom django import models'}
         </motion.div>
         
         <motion.div
@@ -63,7 +63,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           }}
           transition={{ duration: 9, repeat: Infinity, ease: "easeInOut", delay: 1 }}
         >
-          {'if (coding) { happiness++; }'}
+          {'if coding:\n    happiness += 1'}
         </motion.div>
         
         <motion.div
@@ -75,7 +75,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           }}
           transition={{ duration: 11, repeat: Infinity, ease: "easeInOut", delay: 3 }}
         >
-          {'console.log("Building amazing apps");'}
+          {'print("Building amazing apps")'}
         </motion.div>
         
         {/* Geometric Shapes */}
