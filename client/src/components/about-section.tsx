@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
 import profilePhoto from "@assets/image_1756117180734.png";
 
 interface AboutSectionProps {
@@ -13,40 +14,39 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
     { value: "15+", label: "Technologies", color: "text-blue-accent" },
   ];
 
+  const [displayText, setDisplayText] = useState("");
+  const fullText = "if coding:\n    happiness += 1";
+  
+  useEffect(() => {
+    let currentIndex = 0;
+    let isDeleting = false;
+    
+    const typeWriter = () => {
+      if (!isDeleting && currentIndex < fullText.length) {
+        setDisplayText(fullText.slice(0, currentIndex + 1));
+        currentIndex++;
+        setTimeout(typeWriter, 100);
+      } else if (!isDeleting && currentIndex === fullText.length) {
+        setTimeout(() => {
+          isDeleting = true;
+          typeWriter();
+        }, 2000);
+      } else if (isDeleting && currentIndex > 0) {
+        setDisplayText(fullText.slice(0, currentIndex - 1));
+        currentIndex--;
+        setTimeout(typeWriter, 50);
+      } else if (isDeleting && currentIndex === 0) {
+        isDeleting = false;
+        setTimeout(typeWriter, 500);
+      }
+    };
+    
+    typeWriter();
+  }, []);
+
   return (
     <section className="min-h-screen bg-gradient-to-br from-navy to-navy-light text-white relative overflow-hidden">
-      {/* Typing Animation */}
-      <div className="absolute top-8 left-4 sm:left-8 pointer-events-none">
-        <motion.div
-          className="text-green-400 font-mono text-sm opacity-60"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 0.6 }}
-          transition={{ duration: 1, delay: 0.5 }}
-        >
-          <motion.span
-            initial={{ width: 0 }}
-            animate={{ width: "auto" }}
-            transition={{ duration: 3, delay: 1 }}
-            className="inline-block overflow-hidden whitespace-nowrap"
-          >
-            if coding:
-          </motion.span>
-          <br />
-          <motion.span
-            initial={{ width: 0 }}
-            animate={{ width: "auto" }}
-            transition={{ duration: 2.5, delay: 4 }}
-            className="inline-block overflow-hidden whitespace-nowrap ml-4"
-          >
-            happiness += 1
-          </motion.span>
-          <motion.span
-            className="inline-block w-2 h-5 bg-green-400 ml-1"
-            animate={{ opacity: [1, 0, 1] }}
-            transition={{ duration: 1, repeat: Infinity, delay: 6.5 }}
-          />
-        </motion.div>
-      </div>
+
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -55,6 +55,14 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
+            {/* Typing Animation */}
+            <div className="mb-6">
+              <div className="text-green-400 font-mono text-sm opacity-70 whitespace-pre">
+                {displayText}
+                <span className="animate-pulse">|</span>
+              </div>
+            </div>
+            
             <h1 className="text-5xl lg:text-6xl font-bold mb-6" data-testid="text-hero-title">
               Senior Full Stack <span className="text-blue-accent">Developer</span>
             </h1>
