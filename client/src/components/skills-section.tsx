@@ -32,7 +32,7 @@ export default function SkillsSection() {
 
   const softSkills = [
     "Independence", "Self/Quick Learning", "Problem Solving", 
-    "Communication", "Agile/Scrum"
+    "Communication", "Agile/Scrum", "Multilingual", "Multinational"
   ];
 
   const languages = [
