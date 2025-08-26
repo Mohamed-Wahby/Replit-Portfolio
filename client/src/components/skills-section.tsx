@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
+import githubIcon from "@assets/image_1756221010996.png";
 
 export default function SkillsSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -22,12 +23,12 @@ export default function SkillsSection() {
   ];
 
   const tools = [
-    { name: "GitHub", icon: "🐙" },
-    { name: "Azure DevOps", icon: "🚀" },
-    { name: "Visual Studio", icon: "💜" },
-    { name: "SSMS", icon: "🗄️" },
-    { name: "SoapUI", icon: "🧪" },
-    { name: "AWS", icon: "☁️" },
+    { name: "GitHub", icon: githubIcon, isImage: true },
+    { name: "Azure DevOps", icon: "🚀", isImage: false },
+    { name: "Visual Studio", icon: "💜", isImage: false },
+    { name: "SSMS", icon: "🗄️", isImage: false },
+    { name: "SoapUI", icon: "🧪", isImage: false },
+    { name: "AWS", icon: "☁️", isImage: false },
   ];
 
   const softSkills = [
@@ -107,7 +108,18 @@ export default function SkillsSection() {
                   whileHover={{ y: -2, scale: 1.05 }}
                   data-testid={`card-tool-${index}`}
                 >
-                  <div className="text-4xl mb-2">{tool.icon}</div>
+                  <div className="mb-2 flex justify-center items-center h-12">
+                    {tool.isImage ? (
+                      <img 
+                        src={tool.icon} 
+                        alt={tool.name} 
+                        className="h-10 w-10 object-contain filter brightness-0"
+                        data-testid={`img-tool-icon-${index}`}
+                      />
+                    ) : (
+                      <span className="text-4xl">{tool.icon}</span>
+                    )}
+                  </div>
                   <p className="font-medium text-navy" data-testid={`text-tool-name-${index}`}>{tool.name}</p>
                 </motion.div>
               ))}
