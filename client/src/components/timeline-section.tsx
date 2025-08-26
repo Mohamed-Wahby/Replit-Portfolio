@@ -6,7 +6,7 @@ export default function TimelineSection() {
       title: "Senior Full-Stack Software Developer",
       company: "Fachmedien Otto-Schmidt KG, Germany",
       period: "2023 - 2025",
-      description: "Development and co-management of the E-Shop www.fachmedien.de (Dotnet Core, C#, JavaScript, Jquery, Ajax, Cronjobs, HTML, CSS, Bootstrap, Responsive, Barrier-Free, Entity Framework, LINQ, SQL, Databases, SSMS, RegEx, Mailing, MJML, DevExtreme). Web development of internal Tools/Workflows (Python, Django, Rest/Soap API). Use/expansion of interfaces, APIs and web services to external applications related to online publishing.",
+      description: "Led development and management of the E-Shop www.fachmedien.de using .NET Core, C#, JavaScript, jQuery, and Bootstrap, ensuring responsive and accessible design. Developed comprehensive internal tools, web services, and REST/SOAP APIs using Django and Python. Implemented data processing solutions with XSLT, XML, and various web technologies to support online publishing operations.",
       color: "bg-blue-accent",
       side: "left"
     },
@@ -14,7 +14,7 @@ export default function TimelineSection() {
       title: "Full-Stack Software Developer",
       company: "Fachmedien Otto-Schmidt KG, Germany",
       period: "2021 - 2023",
-      description: "Development/optimization of scripts for mass processing of structured data (XSLT, DTD, XML, Xpath, Schematron, Batch). Use of modern development and versioning tools and environments such as Microsoft® Visual Studio, SVN, GIT and Azure® DevOps. Continued development of E-Shop and internal systems using diverse technology stack.",
+      description: "Contributed to development and management of the E-Shop www.fachmedien.de using .NET Core, C#, and JavaScript technologies. Developed and optimized internal tools and web services using Django, Bootstrap, and XSLT for data processing workflows. Implemented comprehensive solutions for structured data processing including XML, XPath, and Schematron validation, while utilizing modern development tools including Visual Studio, Git, and Azure DevOps.",
       color: "bg-success",
       side: "right"
     },
