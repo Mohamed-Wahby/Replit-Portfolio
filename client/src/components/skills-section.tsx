@@ -13,7 +13,7 @@ export default function SkillsSection() {
     { name: "Django / Python", percentage: 90, color: "bg-gradient-to-r from-green-600 to-emerald-600" },
     { name: "Entity Framework / LINQ / SQL / Databases", percentage: 90, color: "bg-gradient-to-r from-purple-600 to-violet-600" },
     { name: "Node.js / Express", percentage: 88, color: "bg-success" },
-    { name: "JavaScript / TypeScript", percentage: 85, color: "bg-warning" },
+    { name: "JavaScript / jQuery / Ajax", percentage: 85, color: "bg-warning" },
   ];
 
   const tools = [
