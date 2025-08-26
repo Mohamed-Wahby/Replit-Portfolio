@@ -12,8 +12,9 @@ export default function SkillsSection() {
     { name: ".Net Core / C#", percentage: 95, color: "bg-gradient-to-r from-blue-600 to-indigo-600" },
     { name: "Django / Python", percentage: 90, color: "bg-gradient-to-r from-green-600 to-emerald-600" },
     { name: "Entity Framework / LINQ / SQL / Databases", percentage: 90, color: "bg-gradient-to-r from-purple-600 to-violet-600" },
-    { name: "HTML / CSS / SCSS", percentage: 88, color: "bg-success" },
-    { name: "JavaScript / jQuery / Ajax", percentage: 85, color: "bg-warning" },
+    { name: "HTML / CSS / SCSS", percentage: 88, color: "bg-gradient-to-r from-orange-500 to-red-500" },
+    { name: "JavaScript / jQuery / Ajax", percentage: 85, color: "bg-gradient-to-r from-yellow-500 to-orange-500" },
+    { name: "REST / SOAP", percentage: 85, color: "bg-gradient-to-r from-teal-500 to-cyan-500" },
   ];
 
   const tools = [
@@ -67,7 +68,7 @@ export default function SkillsSection() {
                 <div key={index}>
                   <div className="flex justify-between mb-2">
                     <span className="font-medium text-navy" data-testid={`text-skill-name-${index}`}>{skill.name}</span>
-                    <span className={`font-medium ${skill.color === "bg-blue-accent" ? "text-blue-accent" : skill.color === "bg-success" ? "text-success" : "text-warning"}`} data-testid={`text-skill-percentage-${index}`}>
+                    <span className="font-medium text-navy" data-testid={`text-skill-percentage-${index}`}>
                       {skill.percentage}%
                     </span>
                   </div>
