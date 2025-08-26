@@ -92,7 +92,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               }}
               transition={{ 
                 scale: { duration: 0.5, delay: 0.4 },
-                rotateY: { duration: 15, repeat: Infinity, ease: "linear" }
+                rotateY: { duration: 20, repeat: Infinity, ease: "linear" }
               }}
               data-testid="img-profile-photo"
             >
