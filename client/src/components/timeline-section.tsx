@@ -3,18 +3,18 @@ import { motion } from "framer-motion";
 export default function TimelineSection() {
   const timelineItems = [
     {
-      title: "Senior Full Stack Developer",
-      company: "TechCorp Solutions",
-      period: "2022 - Present",
-      description: "Leading development of enterprise applications using React, Node.js, and AWS. Mentoring junior developers and architecting scalable solutions.",
+      title: "Senior Full-Stack Software Developer",
+      company: "Fachmedien Otto-Schmidt KG, Düsseldorf, Germany",
+      period: "03.2023 - Present",
+      description: "Development and co-management of the E-Shop www.fachmedien.de (Dotnet Core, C#, JavaScript, Jquery, Ajax, Cronjobs, HTML, CSS, Bootstrap, Responsive, Barrier-Free, Entity Framework, LINQ, SQL, Databases, SSMS, RegEx, Mailing, MJML, DevExtreme). Web development of internal Tools/Workflows (Python, Django, Rest/Soap API). Use/expansion of interfaces, APIs and web services to external applications related to online publishing.",
       color: "bg-blue-accent",
       side: "left"
     },
     {
-      title: "Full Stack Developer",
-      company: "StartupXYZ",
-      period: "2020 - 2022",
-      description: "Developed and maintained web applications using MERN stack. Improved application performance by 40% and implemented CI/CD pipelines.",
+      title: "Full-Stack Software Developer",
+      company: "Fachmedien Otto-Schmidt KG, Düsseldorf, Germany",
+      period: "02.2021 - 03.2023",
+      description: "Development/optimization of scripts for mass processing of structured data (XSLT, DTD, XML, Xpath, Schematron, Batch). Use of modern development and versioning tools and environments such as Microsoft® Visual Studio, SVN, GIT and Azure® DevOps. Continued development of E-Shop and internal systems using diverse technology stack.",
       color: "bg-success",
       side: "right"
     },
