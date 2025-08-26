@@ -31,8 +31,8 @@ export default function SkillsSection() {
   ];
 
   const softSkills = [
-    "Problem Solving", "Communication", "Agile/Scrum", 
-    "Independence", "Self/Quick Learning"
+    "Independence", "Self/Quick Learning", "Problem Solving", 
+    "Communication", "Agile/Scrum"
   ];
 
   const languages = [
