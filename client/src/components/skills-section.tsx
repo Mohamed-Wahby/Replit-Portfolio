@@ -24,7 +24,7 @@ export default function SkillsSection() {
   const tools = [
     { name: "GitHub", icon: "🐙" },
     { name: "Azure DevOps", icon: "⚙️" },
-    { name: "Visual Studio", icon: "💻" },
+    { name: "Visual Studio", icon: "</>" },
     { name: "SSMS", icon: "🗄️" },
     { name: "SoapUI", icon: "🧪" },
     { name: "AWS", icon: "☁️" },
