@@ -6,7 +6,7 @@ export default function TimelineSection() {
       title: "Senior Full-Stack Developer (Freelancer)",
       company: "Various Companies",
       period: "2025 - Present",
-      description: "Providing freelance software development services to various clients, delivering custom web applications, e-commerce solutions, and full-stack development projects. Specializing in modern technologies including React, Node.js, Python, Django, and .NET Core to meet diverse client requirements.",
+      description: "Providing freelance software development services to various clients, delivering custom web applications, e-commerce solutions, and full-stack development projects. Specializing in modern technologies to meet diverse client requirements.",
       color: "bg-purple-500",
       side: "left"
     },
