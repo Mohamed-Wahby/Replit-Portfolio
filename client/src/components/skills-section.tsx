@@ -114,7 +114,7 @@ export default function SkillsSection() {
                       <img 
                         src={tool.icon} 
                         alt={tool.name} 
-                        className="h-10 w-10 object-contain filter brightness-0"
+                        className="h-10 w-10 object-contain"
                         data-testid={`img-tool-icon-${index}`}
                       />
                     ) : (
