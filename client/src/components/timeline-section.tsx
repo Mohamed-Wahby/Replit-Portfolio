@@ -7,7 +7,7 @@ export default function TimelineSection() {
       company: "Various Companies",
       period: "2025 - Present",
       description: "Providing freelance software development services to various clients, delivering custom web applications, e-commerce solutions, and full-stack development projects. Specializing in modern technologies to meet diverse client requirements.",
-      color: "bg-purple-500",
+      color: "bg-gradient-to-r from-purple-600 to-indigo-600",
       side: "left"
     },
     {
@@ -28,7 +28,7 @@ export default function TimelineSection() {
           using .NET Core, C#, JavaScript, jQuery, Bootstrap, etc., ensuring responsive and accessible design. Advanced from junior to senior, developing comprehensive internal tools, web services, and REST/SOAP APIs using Django and Python. Implemented data processing solutions with XSLT, XML, and various web technologies to support online publishing operations. Utilized modern development tools including Visual Studio, Git, SVN, and Azure DevOps.
         </>
       ),
-      color: "bg-blue-accent",
+      color: "bg-gradient-to-r from-blue-600 to-cyan-600",
       side: "right"
     },
     {
@@ -36,7 +36,7 @@ export default function TimelineSection() {
       company: "dSPACE GmbH, Germany",
       period: "2018 - 2020",
       description: "Specialized in autonomous driving technology, developing cutting-edge Python tools for test automation and data management. Led testing initiatives for autonomous vehicle systems and created robust data processing solutions.",
-      color: "bg-warning",
+      color: "bg-gradient-to-r from-emerald-500 to-teal-500",
       side: "left"
     },
     {
@@ -44,7 +44,7 @@ export default function TimelineSection() {
       company: "Xceedcc",
       period: "2014 - 2015",
       description: "Started my professional career working on IT and telecommunications systems. Gained foundational experience in network infrastructure and system administration.",
-      color: "bg-gray-400",
+      color: "bg-gradient-to-r from-orange-500 to-amber-500",
       side: "right"
     },
     {
@@ -52,7 +52,7 @@ export default function TimelineSection() {
       company: "Multiple Organizations",
       period: "2010 - 2014",
       description: "Gained diverse experience through various internships, building foundational skills and exploring different aspects of technology and engineering.",
-      color: "bg-gray-300",
+      color: "bg-gradient-to-r from-slate-500 to-gray-500",
       side: "left"
     }
   ];
