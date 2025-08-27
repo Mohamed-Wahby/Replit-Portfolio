@@ -78,39 +78,9 @@ export default function SkillsSection() {
         </motion.div>
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-          {/* Technical Skills */}
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-          >
-            <h3 className="text-2xl font-semibold text-navy mb-6" data-testid="text-technical-skills-title">Technical Skills</h3>
-            <div className="space-y-6">
-              {technicalSkills.map((skill, index) => (
-                <div key={index}>
-                  <div className="flex justify-between mb-2">
-                    <span className="font-medium text-navy" data-testid={`text-skill-name-${index}`}>{skill.name}</span>
-                    <span className="font-medium text-navy" data-testid={`text-skill-percentage-${index}`}>
-                      {skill.percentage}%
-                    </span>
-                  </div>
-                  <div className="w-full bg-gray-200 rounded-full h-3">
-                    <motion.div
-                      className={`${skill.color} h-3 rounded-full`}
-                      initial={{ width: 0 }}
-                      animate={{ width: isVisible ? `${skill.percentage}%` : 0 }}
-                      transition={{ duration: 2, delay: index * 0.2 }}
-                      data-testid={`bar-skill-${index}`}
-                    />
-                  </div>
-                </div>
-              ))}
-            </div>
-          </motion.div>
-          
           {/* Tools & Platforms */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
           >
@@ -168,6 +138,36 @@ export default function SkillsSection() {
                 >
                   {skill}
                 </motion.span>
+              ))}
+            </div>
+          </motion.div>
+          
+          {/* Technical Skills */}
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6 }}
+          >
+            <h3 className="text-2xl font-semibold text-navy mb-6" data-testid="text-technical-skills-title">Technical Skills</h3>
+            <div className="space-y-6">
+              {technicalSkills.map((skill, index) => (
+                <div key={index}>
+                  <div className="flex justify-between mb-2">
+                    <span className="font-medium text-navy" data-testid={`text-skill-name-${index}`}>{skill.name}</span>
+                    <span className="font-medium text-navy" data-testid={`text-skill-percentage-${index}`}>
+                      {skill.percentage}%
+                    </span>
+                  </div>
+                  <div className="w-full bg-gray-200 rounded-full h-3">
+                    <motion.div
+                      className={`${skill.color} h-3 rounded-full`}
+                      initial={{ width: 0 }}
+                      animate={{ width: isVisible ? `${skill.percentage}%` : 0 }}
+                      transition={{ duration: 2, delay: index * 0.2 }}
+                      data-testid={`bar-skill-${index}`}
+                    />
+                  </div>
+                </div>
               ))}
             </div>
           </motion.div>
