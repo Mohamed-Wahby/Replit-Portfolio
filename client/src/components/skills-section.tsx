@@ -38,8 +38,9 @@ export default function SkillsSection() {
     { name: "SVN", icon: svnIcon, isImage: true },
     { name: "GIT", icon: gitIcon, isImage: true },
     { name: "SQL Server (SSMS)", icon: ssmsIcon, isImage: true },
-    { name: "SoapUI", icon: soapUIIcon, isImage: true },
+    { name: "DB Browser for SQLite", icon: "🗃️", isImage: false },
     { name: "Oxygen XML Editor", icon: oxygenXMLIcon, isImage: true },
+    { name: "SoapUI", icon: soapUIIcon, isImage: true },
     { name: "AWS", icon: "☁️", isImage: false },
   ];
 
