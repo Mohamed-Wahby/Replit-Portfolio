@@ -10,6 +10,7 @@ import pycharmIcon from "@assets/image_1756296721618.png";
 import ssmsIcon from "@assets/image_1756296990497.png";
 import oxygenXMLIcon from "@assets/image_1756297467572.png";
 import sqliteBrowserIcon from "@assets/image_1756297993226.png";
+import awsEc2Icon from "@assets/image_1756300378927.png";
 
 export default function SkillsSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -42,7 +43,7 @@ export default function SkillsSection() {
     { name: "DB Browser for SQLite", icon: sqliteBrowserIcon, isImage: true },
     { name: "Oxygen XML Editor", icon: oxygenXMLIcon, isImage: true },
     { name: "SoapUI", icon: soapUIIcon, isImage: true },
-    { name: "AWS", icon: "☁️", isImage: false },
+    { name: "AWS EC2", icon: awsEc2Icon, isImage: true },
   ];
 
   const softSkills = [
