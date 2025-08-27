@@ -4,6 +4,7 @@ import githubIcon from "@assets/image_1756221010996.png";
 import azureDevOpsIcon from "@assets/image_1756221179846.png";
 import visualStudioIcon from "@assets/image_1756295985596.png";
 import soapUIIcon from "@assets/image_1756296115348.png";
+import svnIcon from "@assets/image_1756296505318.png";
 
 export default function SkillsSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -31,7 +32,8 @@ export default function SkillsSection() {
     { name: "Visual Studio", icon: visualStudioIcon, isImage: true },
     { name: "SSMS", icon: "🗄️", isImage: false },
     { name: "SoapUI", icon: soapUIIcon, isImage: true },
-    { name: "SVN", icon: "🌿", isImage: false },
+    { name: "SVN", icon: svnIcon, isImage: true },
+    { name: "GIT", icon: "🌳", isImage: false },
     { name: "AWS", icon: "☁️", isImage: false },
   ];
 
