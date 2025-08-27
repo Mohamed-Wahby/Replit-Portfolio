@@ -35,7 +35,7 @@ export default function SkillsSection() {
     { name: "Azure DevOps", icon: azureDevOpsIcon, isImage: true },
     { name: "Visual Studio", icon: visualStudioIcon, isImage: true },
     { name: "PyCharm", icon: pycharmIcon, isImage: true },
-    { name: "SQL Management Studio (SSMS)", icon: ssmsIcon, isImage: true },
+    { name: "SQL Server (SSMS)", icon: ssmsIcon, isImage: true },
     { name: "SoapUI", icon: soapUIIcon, isImage: true },
     { name: "Oxygen XML Editor", icon: oxygenXMLIcon, isImage: true },
     { name: "SVN", icon: svnIcon, isImage: true },
