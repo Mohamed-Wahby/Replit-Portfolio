@@ -31,6 +31,7 @@ export default function SkillsSection() {
     { name: "Visual Studio", icon: visualStudioIcon, isImage: true },
     { name: "SSMS", icon: "🗄️", isImage: false },
     { name: "SoapUI", icon: soapUIIcon, isImage: true },
+    { name: "SVN", icon: "🌿", isImage: false },
     { name: "AWS", icon: "☁️", isImage: false },
   ];
 
