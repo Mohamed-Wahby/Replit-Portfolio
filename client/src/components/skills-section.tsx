@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import githubIcon from "@assets/image_1756221010996.png";
 import azureDevOpsIcon from "@assets/image_1756221179846.png";
+import visualStudioIcon from "@assets/image_1756295985596.png";
 
 export default function SkillsSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -26,7 +27,7 @@ export default function SkillsSection() {
   const tools = [
     { name: "GitHub", icon: githubIcon, isImage: true },
     { name: "Azure DevOps", icon: azureDevOpsIcon, isImage: true },
-    { name: "Visual Studio", icon: "💜", isImage: false },
+    { name: "Visual Studio", icon: visualStudioIcon, isImage: true },
     { name: "SSMS", icon: "🗄️", isImage: false },
     { name: "SoapUI", icon: "🧪", isImage: false },
     { name: "AWS", icon: "☁️", isImage: false },
