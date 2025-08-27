@@ -9,6 +9,7 @@ import gitIcon from "@assets/image_1756296617574.png";
 import pycharmIcon from "@assets/image_1756296721618.png";
 import ssmsIcon from "@assets/image_1756296990497.png";
 import oxygenXMLIcon from "@assets/image_1756297467572.png";
+import sqliteBrowserIcon from "@assets/image_1756297993226.png";
 
 export default function SkillsSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -38,7 +39,7 @@ export default function SkillsSection() {
     { name: "SVN", icon: svnIcon, isImage: true },
     { name: "GIT", icon: gitIcon, isImage: true },
     { name: "SQL Server (SSMS)", icon: ssmsIcon, isImage: true },
-    { name: "DB Browser for SQLite", icon: "🗃️", isImage: false },
+    { name: "DB Browser for SQLite", icon: sqliteBrowserIcon, isImage: true },
     { name: "Oxygen XML Editor", icon: oxygenXMLIcon, isImage: true },
     { name: "SoapUI", icon: soapUIIcon, isImage: true },
     { name: "AWS", icon: "☁️", isImage: false },
