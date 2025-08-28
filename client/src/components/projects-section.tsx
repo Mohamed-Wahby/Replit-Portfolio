@@ -16,7 +16,7 @@ export default function ProjectsSection() {
   const projects = [
     {
       title: "Fachmedien.de",
-      description: "Professional E-Commerce platform specializing in legal, tax, and business literature. Features comprehensive product catalog from different suppliers, user authentication, integrated payment processing, and much more...",
+      description: "Full-stack e-commerce solution for professional legal publications. Developed comprehensive marketplace with multi-vendor catalog management, user authentication system, payment gateway integration, advanced filtering, and subscription-based services for 10,000+ business customers.",
       image: fachmedienScreenshot,
       tags: ["React", "Node.js", "MongoDB"],
       category: "web"
