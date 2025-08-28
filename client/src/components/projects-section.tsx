@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
-import fachmedienScreenshot from "@assets/generated_images/Real_fachmedien.de_homepage_0b2634db.png";
+import fachmedienScreenshot from "@assets/image_1756373812810.png";
 
 export default function ProjectsSection() {
   const [activeFilter, setActiveFilter] = useState("all");
