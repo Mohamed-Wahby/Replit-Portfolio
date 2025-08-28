@@ -16,7 +16,7 @@ export default function ProjectsSection() {
   const projects = [
     {
       title: "Fachmedien.de",
-      description: "Full-stack e-commerce marketplace for professional legal publications featuring comprehensive barrier-free, device-responsive design with multi-vendor catalog management, user authentication system, payment gateway integration, advanced filtering, and subscription-based services for 10,000+ business customers.",
+      description: "Full-stack e-commerce marketplace for professional legal publications featuring comprehensive barrier-free, device-responsive design with multi-vendor catalog management, user authentication system, payment gateway integration, advanced filtering, and subscription-based services for 50,000+ business customers.",
       image: fachmedienScreenshot,
       tags: [".NET Core", "DevExtreme", "JavaScript", "jQuery", "Ajax", "SCSS"],
       category: "web",
