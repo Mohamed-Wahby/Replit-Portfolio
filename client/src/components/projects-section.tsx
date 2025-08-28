@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
+import fachmedienScreenshot from "@assets/generated_images/fachmedien.de_homepage_screenshot_69de87d4.png";
 
 export default function ProjectsSection() {
   const [activeFilter, setActiveFilter] = useState("all");
@@ -14,9 +15,9 @@ export default function ProjectsSection() {
 
   const projects = [
     {
-      title: "E-Commerce Platform",
-      description: "Full-stack e-commerce solution built with React, Node.js, and Stripe integration. Features include user authentication, cart management, and payment processing.",
-      image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      title: "Fachmedien.de",
+      description: "Professional B2B publishing platform specializing in legal, tax, and business literature. Features comprehensive product catalog, user authentication, and integrated payment processing.",
+      image: fachmedienScreenshot,
       tags: ["React", "Node.js", "MongoDB"],
       category: "web"
     },
