@@ -19,7 +19,8 @@ export default function ProjectsSection() {
       description: "Full-stack e-commerce marketplace for professional legal publications. Developed comprehensive barrier-free, device-responsive marketplace with multi-vendor catalog management, user authentication system, payment gateway integration, advanced filtering, and subscription-based services for 10,000+ business customers.",
       image: fachmedienScreenshot,
       tags: ["React", "Node.js", "MongoDB"],
-      category: "web"
+      category: "web",
+      url: "https://www.fachmedien.de"
     },
     {
       title: "Task Management App",
@@ -159,7 +160,9 @@ export default function ProjectsSection() {
                 </div>
                 <div className="flex space-x-4">
                   <motion.a
-                    href="#"
+                    href={project.url || "#"}
+                    target={project.url ? "_blank" : "_self"}
+                    rel={project.url ? "noopener noreferrer" : undefined}
                     className="text-blue-accent hover:text-blue-600 font-medium flex items-center"
                     whileHover={{ scale: 1.05 }}
                     data-testid={`link-project-demo-${index}`}
