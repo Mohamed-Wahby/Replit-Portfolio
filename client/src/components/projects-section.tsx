@@ -16,7 +16,7 @@ export default function ProjectsSection() {
   const projects = [
     {
       title: "Fachmedien.de",
-      description: "Professional B2B publishing platform specializing in legal, tax, and business literature. Features comprehensive product catalog, user authentication, and integrated payment processing.",
+      description: "Professional E-Commerce platform specializing in legal, tax, and business literature. Features comprehensive product catalog, user authentication, integrated payment processing, and much more...",
       image: fachmedienScreenshot,
       tags: ["React", "Node.js", "MongoDB"],
       category: "web"
