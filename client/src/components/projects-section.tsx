@@ -167,15 +167,6 @@ export default function ProjectsSection() {
                     <ExternalLink size={16} className="mr-1" />
                     Live Demo
                   </motion.a>
-                  <motion.a
-                    href="#"
-                    className="text-gray-600 hover:text-gray-800 font-medium flex items-center"
-                    whileHover={{ scale: 1.05 }}
-                    data-testid={`link-project-code-${index}`}
-                  >
-                    <Github size={16} className="mr-1" />
-                    Code
-                  </motion.a>
                 </div>
               </div>
             </motion.div>
