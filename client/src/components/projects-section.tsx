@@ -25,7 +25,7 @@ export default function ProjectsSection() {
     {
       title: "Pubamanger",
       description: "Django-powered content management platform that centralizes publication metadata, pricing, and digital assets, featuring automated multi-channel distribution to external e-commerce platforms via REST API endpoints, FTP synchronization, and AWS cloud integration for streamlined content delivery workflows.",
-      image: "https://images.unsplash.com/photo-1551033406-611cf9a28f45?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Django", "Python", "Bootstrap", "SQLite", "REST API", "JSON", "Database", "Content Management"],
       category: "api"
     },
