@@ -9,8 +9,7 @@ export default function ProjectsSection() {
   const filters = [
     { id: "all", label: "All Projects" },
     { id: "web", label: "Web Apps" },
-    { id: "api", label: "API/Backend" },
-    { id: "data", label: "Converters & Internal tools" },
+    { id: "api", label: "Internal Tools" },
   ];
 
   const projects = [
