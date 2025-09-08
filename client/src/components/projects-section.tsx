@@ -8,7 +8,7 @@ export default function ProjectsSection() {
 
   const filters = [
     { id: "all", label: "All Projects" },
-    { id: "web", label: "Web Apps" },
+    { id: "web", label: "Web Apps/APIs" },
     { id: "api", label: "Internal Tools" },
   ];
 
