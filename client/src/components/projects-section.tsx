@@ -59,7 +59,7 @@ export default function ProjectsSection() {
     {
       title: "xslt Coverters",
       description: "Specialized XML processing tools for online publishing workflows that individually and bulk process publication XML files to create various output formats for different purposes, including automated generation of yearly registers and comprehensive publication table of contents.",
-      image: "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["XSLT", "XML", "XPath", "Oxygen Editor"],
       category: "api"
     }
