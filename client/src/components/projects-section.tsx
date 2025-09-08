@@ -29,34 +29,6 @@ export default function ProjectsSection() {
       category: "web"
     },
     {
-      title: "Task Management App",
-      description: "Collaborative task management application with real-time updates, team collaboration features, and project tracking capabilities.",
-      image: "https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      tags: ["Next.js", "Socket.io", "Redis"],
-      category: "web"
-    },
-    {
-      title: "RESTful API Service",
-      description: "Scalable REST API with authentication, rate limiting, and comprehensive documentation. Deployed on AWS with auto-scaling capabilities.",
-      image: "https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      tags: ["Express.js", "PostgreSQL", "AWS"],
-      category: "api"
-    },
-    {
-      title: "Analytics Dashboard",
-      description: "Real-time analytics dashboard with interactive charts, data visualization, and export capabilities for business intelligence.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      tags: ["Vue.js", "D3.js", "Python"],
-      category: "web"
-    },
-    {
-      title: "Social Media Platform",
-      description: "Full-featured social media platform with user profiles, real-time messaging, content sharing, and advanced privacy controls.",
-      image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      tags: ["React", "GraphQL", "AWS S3"],
-      category: "web"
-    },
-    {
       title: "XSLT Converters",
       description: "Specialized XML processing tools for online publishing workflows that individually and bulk process publication XML files to create various output formats for different purposes, including automated generation of yearly registers and comprehensive publication table of contents.",
       image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
