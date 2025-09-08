@@ -56,6 +56,13 @@ export default function ProjectsSection() {
       image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["React", "GraphQL", "AWS S3"],
       category: "web"
+    },
+    {
+      title: "Pubamanger",
+      description: "Internal publications management system that centralizes publication info, pricing, cover photos, and metadata, delivering content to external applications and stores via JSON API with integrated REST Framework for efficient data distribution.",
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      tags: ["REST API", "JSON", "Database", "Content Management"],
+      category: "api"
     }
   ];
 
@@ -86,7 +93,11 @@ export default function ProjectsSection() {
     "JavaScript": "bg-yellow-100 text-yellow-800",
     "jQuery": "bg-blue-100 text-blue-800",
     "Ajax": "bg-green-100 text-green-800",
-    "SCSS": "bg-pink-100 text-pink-800"
+    "SCSS": "bg-pink-100 text-pink-800",
+    "REST API": "bg-indigo-100 text-indigo-800",
+    "JSON": "bg-gray-100 text-gray-800",
+    "Database": "bg-emerald-100 text-emerald-800",
+    "Content Management": "bg-teal-100 text-teal-800"
   };
 
   return (
