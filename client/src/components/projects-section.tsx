@@ -18,7 +18,7 @@ export default function ProjectsSection() {
       title: "Fachmedien.de",
       description: "Full-stack e-commerce marketplace for professional legal publications featuring comprehensive barrier-free, device-responsive design with multi-vendor catalog management, user authentication system, payment gateway integration, advanced filtering, and subscription-based services for 50,000+ business customers.",
       image: fachmedienScreenshot,
-      tags: [".NET Core", "DevExtreme", "JavaScript", "jQuery", "Ajax", "SCSS"],
+      tags: [".NET Core", "Entity Framework", "DevExtreme", "JavaScript", "jQuery", "Ajax", "SCSS"],
       category: "web",
       url: "https://www.fachmedien.de"
     },
@@ -89,6 +89,7 @@ export default function ProjectsSection() {
     "GraphQL": "bg-purple-100 text-purple-800",
     "AWS S3": "bg-orange-100 text-orange-800",
     ".NET Core": "bg-purple-100 text-purple-800",
+    "Entity Framework": "bg-indigo-100 text-indigo-800",
     "DevExtreme": "bg-orange-100 text-orange-800",
     "JavaScript": "bg-yellow-100 text-yellow-800",
     "jQuery": "bg-blue-100 text-blue-800",
