@@ -29,7 +29,7 @@ export default function Header({ activeTab, setActiveTab }: HeaderProps) {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0">
-            <h1 className="text-xl font-bold text-navy" data-testid="text-site-title">Mohamed Wahby</h1>
+            <h1 className="text-xl font-bold text-navy" data-testid="text-site-title">Mohamed Wahby, MSc.</h1>
             <p className="text-sm text-gray-600" data-testid="text-site-subtitle">Senior Full Stack Developer</p>
           </div>
           

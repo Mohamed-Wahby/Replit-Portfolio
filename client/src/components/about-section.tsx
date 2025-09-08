@@ -129,7 +129,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             >
               <img 
                 src={profilePhoto}
-                alt="Mohamed Wahby"
+                alt="Mohamed Wahby, MSc."
                 className="object-cover object-center"
                 style={{ width: '100px', height: '120px', transform: 'translateY(-4px)' }}
               />
