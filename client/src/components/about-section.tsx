@@ -60,7 +60,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             </h1>
             <p className="text-xl mb-8 text-gray-300 leading-relaxed" data-testid="text-hero-description">
               Passionate about creating scalable web applications and delivering exceptional user experiences. 
-              With 10+ years of experience in modern technologies and fluent in German, English, and Arabic.
+              With 10+ years of experience in modern technologies and fluent in German, English, and Egyptian Arabic.
             </p>
             <div className="flex space-x-4">
               <motion.button
