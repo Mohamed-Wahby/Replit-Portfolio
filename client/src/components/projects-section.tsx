@@ -55,6 +55,13 @@ export default function ProjectsSection() {
       image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["React", "GraphQL", "AWS S3"],
       category: "web"
+    },
+    {
+      title: "xslt Coverters",
+      description: "Specialized XML processing tools for online publishing workflows that individually and bulk process publication XML files to create various output formats for different purposes, including automated generation of yearly registers and comprehensive publication table of contents.",
+      image: "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      tags: ["XSLT", "XML", "XPath", "Oxygen Editor"],
+      category: "api"
     }
   ];
 
@@ -93,7 +100,11 @@ export default function ProjectsSection() {
     "REST API": "bg-indigo-100 text-indigo-800",
     "JSON": "bg-gray-100 text-gray-800",
     "Database": "bg-emerald-100 text-emerald-800",
-    "Content Management": "bg-teal-100 text-teal-800"
+    "Content Management": "bg-teal-100 text-teal-800",
+    "XSLT": "bg-orange-100 text-orange-800",
+    "XML": "bg-red-100 text-red-800",
+    "XPath": "bg-yellow-100 text-yellow-800",
+    "Oxygen Editor": "bg-cyan-100 text-cyan-800"
   };
 
   return (
