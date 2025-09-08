@@ -9,7 +9,6 @@ export default function ProjectsSection() {
   const filters = [
     { id: "all", label: "All Projects" },
     { id: "web", label: "Web Apps" },
-    { id: "mobile", label: "Mobile" },
     { id: "api", label: "API/Backend" },
   ];
 
@@ -42,13 +41,6 @@ export default function ProjectsSection() {
       image: "https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Express.js", "PostgreSQL", "AWS"],
       category: "api"
-    },
-    {
-      title: "Fitness Tracking App",
-      description: "React Native mobile application for fitness tracking with workout plans, progress monitoring, and social sharing features.",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      tags: ["React Native", "Firebase", "Expo"],
-      category: "mobile"
     },
     {
       title: "Analytics Dashboard",
