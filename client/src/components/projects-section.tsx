@@ -10,6 +10,7 @@ export default function ProjectsSection() {
     { id: "all", label: "All Projects" },
     { id: "web", label: "Web Apps" },
     { id: "api", label: "API/Backend" },
+    { id: "data", label: "Data structures / Converters" },
   ];
 
   const projects = [
