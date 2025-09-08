@@ -59,7 +59,7 @@ export default function ProjectsSection() {
     },
     {
       title: "Pubamanger",
-      description: "Internal publications management system that centralizes publication info and metadata, delivering content to external applications and e-shops via FTP, AWS, and via REST API for efficient data distribution.",
+      description: "Internal publications management webbased system that centralizes publication info and metadata, delivering content to external applications and e-shops via FTP, AWS, and via REST API for efficient data distribution.",
       image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Django", "Python", "Bootstrap", "SQLite", "REST API", "JSON", "Database", "Content Management"],
       category: "api"
