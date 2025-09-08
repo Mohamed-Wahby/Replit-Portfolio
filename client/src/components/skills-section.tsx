@@ -53,7 +53,7 @@ export default function SkillsSection() {
   ];
 
   const languages = [
-    { name: "Arabic", level: "Native", flag: "🇪🇬" },
+    { name: "Arabic (Egypt)", level: "Native", flag: "🇪🇬" },
     { name: "English", level: "Fluent", flag: "🇬🇧" },
     { name: "German", level: "Fluent", flag: "🇩🇪" }
   ];

@@ -170,7 +170,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
                   Languages
                 </p>
                 <p className="text-white text-lg font-medium" data-testid="text-languages-value">
-                  German, English, Arabic
+                  German, English, Arabic (Egypt)
                 </p>
               </div>
             </motion.div>
