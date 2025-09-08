@@ -183,19 +183,21 @@ export default function ProjectsSection() {
                     </span>
                   ))}
                 </div>
-                <div className="flex space-x-4">
-                  <motion.a
-                    href={project.url || "#"}
-                    target={project.url ? "_blank" : "_self"}
-                    rel={project.url ? "noopener noreferrer" : undefined}
-                    className="text-blue-accent hover:text-blue-600 font-medium flex items-center"
-                    whileHover={{ scale: 1.05 }}
-                    data-testid={`link-project-demo-${index}`}
-                  >
-                    <ExternalLink size={16} className="mr-1" />
-                    Live Demo
-                  </motion.a>
-                </div>
+                {project.url && (
+                  <div className="flex space-x-4">
+                    <motion.a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-accent hover:text-blue-600 font-medium flex items-center"
+                      whileHover={{ scale: 1.05 }}
+                      data-testid={`link-project-demo-${index}`}
+                    >
+                      <ExternalLink size={16} className="mr-1" />
+                      Live Demo
+                    </motion.a>
+                  </div>
+                )}
               </div>
             </motion.div>
           ))}
