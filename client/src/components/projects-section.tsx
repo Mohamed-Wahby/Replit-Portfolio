@@ -57,10 +57,10 @@ export default function ProjectsSection() {
       category: "web"
     },
     {
-      title: "xslt Coverters",
-      description: "Specialized XML processing tools for online publishing workflows that individually and bulk process publication XML files to create various output formats for different purposes, including automated generation of yearly registers and comprehensive publication table of contents.",
+      title: "XSLT Converters",
+      description: "Specialized XML processing tools for online publishing workflows that individually and bulk process publication XML files to create various output formats for different purposes, including automated generation of yearly registers and comprehensive publication table of contents, etc..",
       image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      tags: ["XSLT", "XML", "XPath", "Oxygen Editor"],
+      tags: ["XSLT", "XML", "XPath", "DTD", "Oxygen Editor"],
       category: "api"
     }
   ];
@@ -104,6 +104,7 @@ export default function ProjectsSection() {
     "XSLT": "bg-orange-100 text-orange-800",
     "XML": "bg-red-100 text-red-800",
     "XPath": "bg-yellow-100 text-yellow-800",
+    "DTD": "bg-lime-100 text-lime-800",
     "Oxygen Editor": "bg-cyan-100 text-cyan-800"
   };
 
