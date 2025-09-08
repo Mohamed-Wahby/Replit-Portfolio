@@ -6,6 +6,9 @@ export default function Footer() {
           <p className="text-gray-300" data-testid="text-footer-copyright">
             &copy; 2025 Mohamed Wahby. All rights reserved.
           </p>
+          <p className="text-gray-400 text-sm mt-2" data-testid="text-footer-developed">
+            Developed by: Mohamed Wahby
+          </p>
         </div>
       </div>
     </footer>
