@@ -17,7 +17,7 @@ export default function ProjectsSection() {
       title: "Fachmedien.de",
       description: "Full-stack e-commerce marketplace for professional legal publications featuring comprehensive barrier-free, device-responsive design with multi-vendor catalog management, user authentication system, payment gateway integration, advanced filtering, and subscription-based services for 50,000+ business customers.",
       image: fachmedienScreenshot,
-      tags: [".NET Core", "C#", "Entity Framework", "DevExtreme", "JavaScript", "jQuery", "Ajax", "SCSS"],
+      tags: [".NET Core", "C#", "JavaScript", "Entity Framework", "DevExtreme", "jQuery", "Ajax", "SCSS"],
       category: "web",
       url: "https://www.fachmedien.de"
     },
