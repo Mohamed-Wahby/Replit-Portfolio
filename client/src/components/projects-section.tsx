@@ -45,7 +45,7 @@ export default function ProjectsSection() {
     },
     {
       title: "Various Data Converters",
-      description: "Comprehensive collection of automated data conversion tools and scheduled jobs that transform data formats based on business requirements. Features bidirectional conversion capabilities between XML and JSON, XML to HTML transformation, and custom data processing workflows. Automated execution through Windows Task Scheduler ensures reliable batch processing and seamless integration into existing business operations.",
+      description: "Comprehensive collection of automated data conversion tools and scheduled jobs that transform data formats based on business requirements. Features bidirectional conversion capabilities between XML, JSON, XML and others. Automated execution through Windows Task Scheduler ensures reliable batch processing and seamless integration into existing business operations.",
       image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Python", "Windows Batch", "Windows Task Scheduler"],
       category: "api"
