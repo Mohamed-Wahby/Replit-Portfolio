@@ -29,6 +29,13 @@ export default function ProjectsSection() {
       category: "web"
     },
     {
+      title: "User-Product Webservice",
+      description: "SOAP webservice that manages and delivers sensitive user data and the historic and current relations (abonements) between these users and different products.",
+      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      tags: ["Django", "Python", "SOAP", "Spyne", "SQLite"],
+      category: "web"
+    },
+    {
       title: "XSLT Converters",
       description: "Specialized XML processing tools for online publishing workflows that individually and bulk process publication XML files to create various output formats for different purposes, including automated generation of yearly registers and comprehensive publication table of contents.",
       image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
@@ -77,7 +84,9 @@ export default function ProjectsSection() {
     "XML": "bg-red-100 text-red-800",
     "XPath": "bg-yellow-100 text-yellow-800",
     "DTD": "bg-lime-100 text-lime-800",
-    "Oxygen Editor": "bg-cyan-100 text-cyan-800"
+    "Oxygen Editor": "bg-cyan-100 text-cyan-800",
+    "SOAP": "bg-blue-100 text-blue-800",
+    "Spyne": "bg-green-100 text-green-800"
   };
 
   return (
