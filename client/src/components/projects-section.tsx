@@ -8,6 +8,7 @@ export default function ProjectsSection() {
 
   const filters = [
     { id: "all", label: "All Projects" },
+    { id: "eshops", label: "E-Shops" },
     { id: "web", label: "Web Apps/APIs" },
     { id: "api", label: "Internal Tools" },
   ];
@@ -18,7 +19,7 @@ export default function ProjectsSection() {
       description: "Full-stack e-commerce marketplace for professional legal publications featuring comprehensive barrier-free, device-responsive design with multi-vendor catalog management, user authentication system, payment gateway integration, advanced filtering, and subscription-based services for 50,000+ business customers.",
       image: fachmedienScreenshot,
       tags: [".NET Core", "C#", "JavaScript", "Entity Framework", "DevExtreme", "jQuery", "Ajax", "SCSS"],
-      category: "web",
+      category: "eshops",
       url: "https://www.fachmedien.de"
     },
     {
