@@ -17,7 +17,7 @@ export default function ProjectsSection() {
       title: "Fachmedien.de",
       description: "Full-stack e-commerce marketplace for professional legal publications featuring comprehensive barrier-free, device-responsive design with multi-vendor catalog management, user authentication system, payment gateway integration, advanced filtering, and subscription-based services for 50,000+ business customers.",
       image: fachmedienScreenshot,
-      tags: [".NET Core", "Entity Framework", "DevExtreme", "JavaScript", "jQuery", "Ajax", "SCSS"],
+      tags: [".NET Core", "C#", "Entity Framework", "DevExtreme", "JavaScript", "jQuery", "Ajax", "SCSS"],
       category: "web",
       url: "https://www.fachmedien.de"
     },
@@ -25,7 +25,7 @@ export default function ProjectsSection() {
       title: "Pubmanager",
       description: "Django-powered content management platform that centralizes publication metadata, pricing, and digital assets, featuring automated multi-channel distribution to external e-commerce platforms via RESTful API endpoints, FTP synchronization, and AWS cloud integration for streamlined content delivery workflows.",
       image: "https://images.unsplash.com/photo-1568667256549-094345857637?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      tags: ["Django", "Python", "Bootstrap", "REST API", "Database", "Content Management"],
+      tags: ["Django", "Python", "Bootstrap", "REST API", "Content Management"],
       category: "web"
     },
     {
@@ -67,6 +67,7 @@ export default function ProjectsSection() {
     "GraphQL": "bg-purple-100 text-purple-800",
     "AWS S3": "bg-orange-100 text-orange-800",
     ".NET Core": "bg-purple-100 text-purple-800",
+    "C#": "bg-purple-100 text-purple-800",
     "Entity Framework": "bg-indigo-100 text-indigo-800",
     "DevExtreme": "bg-orange-100 text-orange-800",
     "JavaScript": "bg-yellow-100 text-yellow-800",
