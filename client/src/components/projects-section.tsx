@@ -32,7 +32,7 @@ export default function ProjectsSection() {
     {
       title: "User-Product Webservice",
       description: "Enterprise SOAP webservice built with Django and Spyne that securely manages sensitive user data and maintains comprehensive historical and current subscription relationships between users and products. Features robust data validation, secure authentication protocols, and optimized database queries for high-performance data retrieval and management operations.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Django", "Python", "SOAP", "Spyne", "SQLite"],
       category: "web"
     },
