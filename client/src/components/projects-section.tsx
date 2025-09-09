@@ -42,6 +42,13 @@ export default function ProjectsSection() {
       image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["XSLT", "XML", "XPath", "DTD", "Oxygen Editor"],
       category: "api"
+    },
+    {
+      title: "Various Data Converters",
+      description: "Comprehensive collection of automated data conversion tools and scheduled jobs that transform data formats based on business requirements. Features bidirectional conversion capabilities between XML and JSON, XML to HTML transformation, and custom data processing workflows. Automated execution through Windows Task Scheduler ensures reliable batch processing and seamless integration into existing business operations.",
+      image: "https://images.unsplash.com/photo-1518186233392-c232efbf2373?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      tags: ["Python", "Windows Batch", "Windows Task Scheduler"],
+      category: "api"
     }
   ];
 
@@ -88,7 +95,9 @@ export default function ProjectsSection() {
     "DTD": "bg-lime-100 text-lime-800",
     "Oxygen Editor": "bg-cyan-100 text-cyan-800",
     "SOAP": "bg-blue-100 text-blue-800",
-    "Spyne": "bg-green-100 text-green-800"
+    "Spyne": "bg-green-100 text-green-800",
+    "Windows Batch": "bg-gray-100 text-gray-800",
+    "Windows Task Scheduler": "bg-blue-100 text-blue-800"
   };
 
   return (
