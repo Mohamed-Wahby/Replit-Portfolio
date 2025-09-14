@@ -1,26 +1,11 @@
 {
   "version": 2,
-  "builds": [
-    {
-      "src": "client/index.html",
-      "use": "@vercel/static-build",
-      "config": {
-        "distDir": "dist/public"
-      }
-    },
-    {
-      "src": "server/index.ts",
-      "use": "@vercel/node"
-    }
-  ],
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/public",
   "routes": [
     {
       "src": "/api/(.*)",
-      "dest": "/server/index.ts"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/client/index.html"
+      "dest": "/api/$1"
     }
   ],
   "rewrites": [
@@ -30,7 +15,7 @@
     }
   ],
   "functions": {
-    "server/index.ts": {
+    "api/contact.ts": {
       "runtime": "nodejs18.x"
     }
   }
