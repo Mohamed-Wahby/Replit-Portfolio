@@ -2,10 +2,9 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertContactMessageSchema } from "@shared/schema";
-import { sendEmail } from "./sendgrid";
 
 export async function registerRoutes(app: Express): Promise<Server> {
-  // Contact form submission endpoint
+  // Contact form submission endpoint (for storage only - EmailJS handles email sending)
   app.post("/api/contact", async (req, res) => {
     try {
       // Validate request body
@@ -20,38 +19,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
 
       const contactData = validationResult.data;
 
-      // Store contact message
+      // Store contact message for record keeping
       const savedMessage = await storage.createContactMessage(contactData);
-
-      // Send email notification
-      const emailSent = await sendEmail({
-        to: "m.wahby26@gmail.com", // Your email address
-        from: "no-reply@portfolio.com", // Sender email (must be verified with SendGrid)
-        subject: `Portfolio Contact: ${contactData.subject || "New Message"}`,
-        text: `
-New contact form submission:
-
-Name: ${contactData.name}
-Email: ${contactData.email}
-Subject: ${contactData.subject || "No subject"}
-
-Message:
-${contactData.message}
-        `,
-        html: `
-<h2>New Contact Form Submission</h2>
-<p><strong>Name:</strong> ${contactData.name}</p>
-<p><strong>Email:</strong> ${contactData.email}</p>
-<p><strong>Subject:</strong> ${contactData.subject || "No subject"}</p>
-<p><strong>Message:</strong></p>
-<p>${contactData.message.replace(/\n/g, '<br>')}</p>
-        `,
-      });
-
-      if (!emailSent) {
-        console.error("Failed to send email notification");
-        // Still return success to user since message was stored
-      }
 
       res.json({
         success: true,

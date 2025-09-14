@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
+import emailjs from '@emailjs/browser';
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -40,8 +41,18 @@ export default function ContactSection() {
     }
 
     try {
-      // Simulate form submission
-      await new Promise(resolve => setTimeout(resolve, 1000));
+      // Send email using EmailJS
+      await emailjs.send(
+        'YOUR_SERVICE_ID',  // Will be replaced with actual service ID
+        'YOUR_TEMPLATE_ID', // Will be replaced with actual template ID
+        {
+          from_name: formData.name,
+          from_email: formData.email,
+          subject: formData.subject || "Portfolio Contact",
+          message: formData.message,
+        },
+        'YOUR_PUBLIC_KEY' // Will be replaced with actual public key
+      );
       
       toast({
         title: "Message Sent!",
@@ -56,6 +67,7 @@ export default function ContactSection() {
         message: ""
       });
     } catch (error) {
+      console.error('EmailJS error:', error);
       toast({
         title: "Error",
         description: "Failed to send message. Please try again.",
