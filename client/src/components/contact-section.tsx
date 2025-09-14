@@ -150,7 +150,7 @@ export default function ContactSection() {
                     whileTap={{ scale: 0.95 }}
                     data-testid={`link-social-${index}`}
                   >
-                    <img src="/attached_assets/linkedinicon_1757855862449.ico" alt="LinkedIn" className="w-6 h-6" />
+                    <img src="/attached_assets/LinkedIn_icon.svg_1757856366988.png" alt="LinkedIn" className="w-6 h-6" />
                   </motion.a>
                 ))}
               </div>
