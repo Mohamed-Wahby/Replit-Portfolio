@@ -95,7 +95,7 @@ export default function ContactSection() {
   ];
 
   const socialLinks = [
-    { name: "LinkedIn", url: "https://www.linkedin.com/in/m-wahby", icon: "💼", color: "bg-[#0077B5] hover:bg-[#005582]" },
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/m-wahby", icon: "💼", color: "bg-[#0073B1] hover:bg-[#005582]" },
   ];
 
   return (
@@ -146,7 +146,7 @@ export default function ContactSection() {
                     href={social.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`${social.color} p-3 rounded-lg transition-colors duration-200 flex items-center justify-center`}
+                    className={`${social.color} p-3 rounded-lg transition-colors duration-200 flex items-center justify-center border-0`}
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                     data-testid={`link-social-${index}`}
