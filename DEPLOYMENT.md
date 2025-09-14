@@ -4,8 +4,7 @@
 
 1. Vercel account
 2. Git repository (GitHub, GitLab, or Bitbucket)
-3. Neon Database account (already configured)
-4. EmailJS account (already configured)
+3. EmailJS account (already configured)
 
 ## Deployment Steps
 
@@ -26,17 +25,17 @@ git push origin main
 3. Import your Git repository
 4. Vercel will automatically detect this as a Vite project
 
-### 3. Environment Variables
+### 3. Environment Variables (Required)
 
-In your Vercel project settings, add these environment variables:
+**IMPORTANT**: Set up these environment variables in Vercel or the contact form will not work:
 
 ```
-DATABASE_URL=your_neon_database_url
-VITE_EMAILJS_SERVICE_ID=service_6160i5n
-VITE_EMAILJS_TEMPLATE_ID=template_ngon6bb
-VITE_EMAILJS_PUBLIC_KEY=DGGbmjxSiZiwIzZZW
-NODE_ENV=production
+VITE_EMAILJS_SERVICE_ID=your_service_id
+VITE_EMAILJS_TEMPLATE_ID=your_template_id
+VITE_EMAILJS_PUBLIC_KEY=your_public_key
 ```
+
+**Security Note**: The previous hardcoded EmailJS credentials have been removed for security. You must rotate your EmailJS keys and set these environment variables.
 
 ### 4. Deploy
 
@@ -45,9 +44,8 @@ NODE_ENV=production
    - Run `npm install`
    - Execute `npm run build` 
    - Deploy your static files
-   - Set up serverless API functions
 
-### 5. Custom Domain (Optional)
+### 4. Custom Domain (Optional)
 
 1. In Vercel project settings, go to "Domains"
 2. Add your custom domain
@@ -56,9 +54,7 @@ NODE_ENV=production
 ## Project Structure for Vercel
 
 ```
-├── api/                    # Serverless API functions
-│   └── contact.ts         # Contact form endpoint
-├── client/                # React frontend
+├── client/                # React frontend source
 ├── dist/public/          # Build output (auto-generated)
 ├── vercel.json           # Vercel configuration
 └── package.json          # Dependencies and scripts
@@ -66,27 +62,42 @@ NODE_ENV=production
 
 ## Features Enabled
 
-✅ **Static Site**: React frontend served via Vercel CDN  
-✅ **Serverless APIs**: Contact form backend  
-✅ **Email Integration**: EmailJS for contact form  
-✅ **Database**: Neon PostgreSQL (serverless)  
+✅ **Static Site**: React portfolio served via Vercel CDN  
+✅ **Email Integration**: EmailJS for contact form (client-side)  
 ✅ **Auto-deployment**: Deploys on every Git push  
 ✅ **HTTPS**: Automatic SSL certificates  
 ✅ **Global CDN**: Fast loading worldwide  
+
+## Important Security Note
+
+⚠️ **EmailJS Credentials**: The current implementation has EmailJS credentials hardcoded in the contact form. For production, you should:
+
+1. Move these to environment variables:
+   ```
+   VITE_EMAILJS_SERVICE_ID=your_service_id
+   VITE_EMAILJS_TEMPLATE_ID=your_template_id
+   VITE_EMAILJS_PUBLIC_KEY=your_public_key
+   ```
+
+2. Update `client/src/components/contact-section.tsx` to use:
+   ```javascript
+   await emailjs.send(
+     import.meta.env.VITE_EMAILJS_SERVICE_ID,
+     import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+     formData,
+     import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+   );
+   ```
+
+3. Rotate your EmailJS keys after making this change
 
 ## Troubleshooting
 
 ### Build Errors
 - Check build logs in Vercel dashboard
 - Verify all dependencies are in `package.json`
-- Ensure environment variables are set
-
-### API Issues
-- Check function logs in Vercel dashboard
-- Verify API endpoints in `api/` directory
-- Check CORS configuration
 
 ### Contact Form Not Working
-- Verify EmailJS environment variables
 - Check browser console for errors
-- Test API endpoint directly
+- Verify EmailJS service is active
+- Test the form locally first
