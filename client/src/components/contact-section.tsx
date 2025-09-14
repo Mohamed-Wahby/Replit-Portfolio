@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin, Send, Linkedin } from "lucide-react";
+import { Mail, Phone, MapPin, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import emailjs from '@emailjs/browser';
+import linkedinIcon from "@assets/LinkedIn_icon.svg_1757856366988.png";
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -150,7 +151,7 @@ export default function ContactSection() {
                     whileTap={{ scale: 0.95 }}
                     data-testid={`link-social-${index}`}
                   >
-                    <Linkedin className="w-6 h-6 text-white" aria-hidden="true" />
+                    <img src={linkedinIcon} alt="LinkedIn" className="w-6 h-6 filter brightness-0 invert shrink-0" />
                   </motion.a>
                 ))}
               </div>
