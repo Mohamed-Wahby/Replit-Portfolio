@@ -143,12 +143,14 @@ export default function ContactSection() {
                   <motion.a
                     key={index}
                     href={social.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={`${social.color} p-3 rounded-lg transition-colors duration-200 flex items-center justify-center`}
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                     data-testid={`link-social-${index}`}
                   >
-                    <span className="text-xl">{social.icon}</span>
+                    <img src="/attached_assets/linkedinicon_1757855862449.ico" alt="LinkedIn" className="w-6 h-6" />
                   </motion.a>
                 ))}
               </div>
