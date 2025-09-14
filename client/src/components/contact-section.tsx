@@ -43,15 +43,15 @@ export default function ContactSection() {
     try {
       // Send email using EmailJS
       await emailjs.send(
-        'YOUR_SERVICE_ID',  // Will be replaced with actual service ID
-        'YOUR_TEMPLATE_ID', // Will be replaced with actual template ID
+        'service_6160i5n',
+        'template_ngon6bb',
         {
           from_name: formData.name,
           from_email: formData.email,
           subject: formData.subject || "Portfolio Contact",
           message: formData.message,
         },
-        'YOUR_PUBLIC_KEY' // Will be replaced with actual public key
+        'DGGbmjxSiZiwIzZZW'
       );
       
       toast({
