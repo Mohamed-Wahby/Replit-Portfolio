@@ -42,20 +42,10 @@ export default function ContactSection() {
     }
 
     try {
-      // Check for required EmailJS environment variables
-      const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-      const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
-      const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
-
-      if (!serviceId || !templateId || !publicKey) {
-        toast({
-          title: "Configuration Error",
-          description: "Email service is not properly configured. Please contact the site administrator.",
-          variant: "destructive",
-        });
-        setIsSubmitting(false);
-        return;
-      }
+      // Use environment variables in production, fallback to development values in Replit
+      const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_6160i5n';
+      const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_ngon6bb';
+      const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY || 'DGGbmjxSiZiwIzZZW';
 
       // Send email using EmailJS
       await emailjs.send(
