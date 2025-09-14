@@ -94,10 +94,7 @@ export default function ContactSection() {
   ];
 
   const socialLinks = [
-    { name: "LinkedIn", url: "#", icon: "💼", color: "bg-blue-600 hover:bg-blue-700" },
-    { name: "GitHub", url: "#", icon: "🐱", color: "bg-gray-800 hover:bg-gray-900" },
-    { name: "Twitter", url: "#", icon: "🐦", color: "bg-blue-400 hover:bg-blue-500" },
-    { name: "Dribbble", url: "#", icon: "🏀", color: "bg-purple-600 hover:bg-purple-700" },
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/m-wahby", icon: "💼", color: "bg-blue-600 hover:bg-blue-700" },
   ];
 
   return (
