@@ -95,7 +95,7 @@ export default function ContactSection() {
   ];
 
   const socialLinks = [
-    { name: "LinkedIn", url: "https://www.linkedin.com/in/m-wahby", icon: "💼", color: "bg-blue-600 hover:bg-blue-700" },
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/m-wahby", icon: "💼", color: "bg-[#0077B5] hover:bg-[#005582]" },
   ];
 
   return (
@@ -151,7 +151,7 @@ export default function ContactSection() {
                     whileTap={{ scale: 0.95 }}
                     data-testid={`link-social-${index}`}
                   >
-                    <img src={linkedinIcon} alt="LinkedIn" className="w-6 h-6 filter brightness-0 invert shrink-0" />
+                    <img src={linkedinIcon} alt="LinkedIn" className="w-6 h-6 shrink-0" />
                   </motion.a>
                 ))}
               </div>
