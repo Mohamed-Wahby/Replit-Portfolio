@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import emailjs from '@emailjs/browser';
+import linkedinIcon from "@assets/LinkedIn_icon.svg_1757856366988.png";
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -150,7 +151,7 @@ export default function ContactSection() {
                     whileTap={{ scale: 0.95 }}
                     data-testid={`link-social-${index}`}
                   >
-                    <img src="/attached_assets/LinkedIn_icon.svg_1757856366988.png" alt="LinkedIn" className="w-6 h-6" />
+                    <img src={linkedinIcon} alt="LinkedIn" className="w-6 h-6 brightness-0 invert" />
                   </motion.a>
                 ))}
               </div>
