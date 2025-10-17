@@ -62,6 +62,109 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               Passionate about creating scalable web applications and delivering exceptional user experiences. 
               With 10+ years of experience in modern technologies and fluency in German, English, and Arabic.
             </p>
+            
+            {/* Personal Info - Mobile Only (before buttons) */}
+            <motion.div
+              className="lg:hidden mb-8 bg-gradient-to-r from-blue-accent/20 to-purple-600/20 backdrop-blur-sm rounded-2xl p-6 border border-white/20 shadow-2xl"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+            >
+              <div className="flex flex-col items-center mb-6">
+                <motion.div
+                  className="rounded-xl border-4 border-white/30 shadow-lg mb-4 overflow-hidden"
+                  style={{ width: '97px', height: '117px' }}
+                  initial={{ scale: 0 }}
+                  animate={{ scale: 1 }}
+                  transition={{ duration: 0.5, delay: 0.4 }}
+                  data-testid="img-profile-photo"
+                >
+                  <img 
+                    src={profilePhoto}
+                    alt="Mohamed Wahby, MSc."
+                    className="object-cover object-center"
+                    style={{ width: '100px', height: '120px', transform: 'translateY(-4px)' }}
+                  />
+                </motion.div>
+                <h3 className="text-2xl font-bold text-center text-white" data-testid="text-personal-info-title">
+                  Personal Information
+                </h3>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <motion.div 
+                  className="flex items-center p-3 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
+                  whileHover={{ scale: 1.02, y: -2 }}
+                  data-testid="card-nationality"
+                >
+                  <div className="w-10 h-10 bg-emerald-500/30 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                    <span className="text-xl">🏁</span>
+                  </div>
+                  <div className="flex-1">
+                    <p className="font-semibold text-emerald-200 text-xs uppercase tracking-wider mb-1" data-testid="text-nationality-label">
+                      Nationalities
+                    </p>
+                    <p className="text-white text-sm font-medium" data-testid="text-nationality-value">
+                      🇩🇪 German / 🇪🇬 Egyptian
+                    </p>
+                  </div>
+                </motion.div>
+
+                <motion.div 
+                  className="flex items-center p-3 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
+                  whileHover={{ scale: 1.02, y: -2 }}
+                  data-testid="card-languages"
+                >
+                  <div className="w-10 h-10 bg-cyan-500/30 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                    <span className="text-xl">🌍</span>
+                  </div>
+                  <div className="flex-1">
+                    <p className="font-semibold text-cyan-200 text-xs uppercase tracking-wider mb-1" data-testid="text-languages-label">
+                      Languages
+                    </p>
+                    <p className="text-white text-sm font-medium" data-testid="text-languages-value">
+                      German, English, Arabic
+                    </p>
+                  </div>
+                </motion.div>
+
+                <motion.div 
+                  className="flex items-center p-3 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
+                  whileHover={{ scale: 1.02, y: -2 }}
+                  data-testid="card-education"
+                >
+                  <div className="w-10 h-10 bg-violet-500/30 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                    <span className="text-xl">🎓</span>
+                  </div>
+                  <div className="flex-1">
+                    <p className="font-semibold text-violet-200 text-xs uppercase tracking-wider mb-1" data-testid="text-education-label">
+                      Education
+                    </p>
+                    <p className="text-white text-sm font-medium" data-testid="text-education-value">
+                      M.Sc. in Engineering (Germany)
+                    </p>
+                  </div>
+                </motion.div>
+
+                <motion.div 
+                  className="flex items-center p-3 bg-white/10 rounded-xl backdrop-blur-sm hover:bg-white/15 transition-all duration-300"
+                  whileHover={{ scale: 1.02, y: -2 }}
+                  data-testid="card-experience"
+                >
+                  <div className="w-10 h-10 bg-orange-500/30 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                    <span className="text-xl">💼</span>
+                  </div>
+                  <div className="flex-1">
+                    <p className="font-semibold text-orange-200 text-xs uppercase tracking-wider mb-1" data-testid="text-experience-label">
+                      Experience
+                    </p>
+                    <p className="text-white text-sm font-medium" data-testid="text-experience-value">
+                      10+ Years
+                    </p>
+                  </div>
+                </motion.div>
+              </div>
+            </motion.div>
+            
             <div className="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
               <motion.button
                 onClick={() => setActiveTab("skills")}
@@ -110,7 +213,8 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             </div>
           </motion.div>
           
-          <div className="flex items-start justify-center lg:justify-start lg:mt-0 mt-8">
+          {/* Workspace Image - Hidden on Mobile */}
+          <div className="hidden lg:flex items-start justify-center lg:justify-start">
             <img 
               src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
               alt="Professional developer workspace with multiple monitors and code" 
@@ -120,9 +224,9 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           </div>
         </div>
         
-        {/* Personal Info Section */}
+        {/* Personal Info Section - Desktop Only */}
         <motion.div
-          className="mt-20 bg-gradient-to-r from-blue-accent/20 to-purple-600/20 backdrop-blur-sm rounded-2xl p-8 border border-white/20 shadow-2xl"
+          className="hidden lg:block mt-20 bg-gradient-to-r from-blue-accent/20 to-purple-600/20 backdrop-blur-sm rounded-2xl p-8 border border-white/20 shadow-2xl"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
