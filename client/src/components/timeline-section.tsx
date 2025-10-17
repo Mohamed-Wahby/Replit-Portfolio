@@ -1,6 +1,11 @@
 import { motion } from "framer-motion";
+import { Home } from "lucide-react";
 
-export default function TimelineSection() {
+interface TimelineSectionProps {
+  setActiveTab: (tab: string) => void;
+}
+
+export default function TimelineSection({ setActiveTab }: TimelineSectionProps) {
   const timelineItems = [
     {
       title: "Senior Full-Stack Developer (Freelancer)",
@@ -60,6 +65,17 @@ export default function TimelineSection() {
   return (
     <section className="min-h-screen bg-white py-12 md:py-20">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Mobile Home Button */}
+        <motion.button
+          onClick={() => setActiveTab("about")}
+          className="md:hidden flex items-center gap-2 text-navy hover:text-blue-accent mb-6 font-medium"
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          data-testid="button-home-mobile"
+        >
+          <Home size={20} />
+          <span>Home</span>
+        </motion.button>
         <motion.div
           className="text-center mb-10 md:mb-16"
           initial={{ opacity: 0, y: 20 }}

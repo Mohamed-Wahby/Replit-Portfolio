@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { Mail, Phone, MapPin, Send, Home } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -8,7 +8,11 @@ import { useToast } from "@/hooks/use-toast";
 import emailjs from '@emailjs/browser';
 import linkedinIcon from "@assets/LinkedIn_icon.svg_1757856366988.png";
 
-export default function ContactSection() {
+interface ContactSectionProps {
+  setActiveTab: (tab: string) => void;
+}
+
+export default function ContactSection({ setActiveTab }: ContactSectionProps) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -106,6 +110,17 @@ export default function ContactSection() {
   return (
     <section className="min-h-screen bg-gradient-to-br from-navy to-navy-light text-white py-20">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Mobile Home Button */}
+        <motion.button
+          onClick={() => setActiveTab("about")}
+          className="md:hidden flex items-center gap-2 text-white hover:text-blue-300 mb-6 font-medium"
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          data-testid="button-home-mobile"
+        >
+          <Home size={20} />
+          <span>Home</span>
+        </motion.button>
         <motion.div
           className="text-center mb-16"
           initial={{ opacity: 0, y: 20 }}

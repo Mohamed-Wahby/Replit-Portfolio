@@ -16,10 +16,10 @@ export default function Home() {
       
       <main className="pt-16">
         {activeTab === "about" && <AboutSection setActiveTab={setActiveTab} />}
-        {activeTab === "timeline" && <TimelineSection />}
-        {activeTab === "skills" && <SkillsSection />}
-        {activeTab === "projects" && <ProjectsSection />}
-        {activeTab === "contact" && <ContactSection />}
+        {activeTab === "timeline" && <TimelineSection setActiveTab={setActiveTab} />}
+        {activeTab === "skills" && <SkillsSection setActiveTab={setActiveTab} />}
+        {activeTab === "projects" && <ProjectsSection setActiveTab={setActiveTab} />}
+        {activeTab === "contact" && <ContactSection setActiveTab={setActiveTab} />}
       </main>
       
       <Footer />

@@ -1,9 +1,13 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink, Github, Home } from "lucide-react";
 import fachmedienScreenshot from "@assets/image_1756374656903.png";
 
-export default function ProjectsSection() {
+interface ProjectsSectionProps {
+  setActiveTab: (tab: string) => void;
+}
+
+export default function ProjectsSection({ setActiveTab }: ProjectsSectionProps) {
   const [activeFilter, setActiveFilter] = useState("all");
 
   const filters = [
@@ -103,6 +107,17 @@ export default function ProjectsSection() {
   return (
     <section className="min-h-screen bg-white py-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Mobile Home Button */}
+        <motion.button
+          onClick={() => setActiveTab("about")}
+          className="md:hidden flex items-center gap-2 text-navy hover:text-blue-accent mb-6 font-medium"
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          data-testid="button-home-mobile"
+        >
+          <Home size={20} />
+          <span>Home</span>
+        </motion.button>
         <motion.div
           className="text-center mb-16"
           initial={{ opacity: 0, y: 20 }}
