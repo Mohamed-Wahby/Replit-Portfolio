@@ -181,3 +181,54 @@
 .skill-bar.animate {
   width: var(--progress-width);
 }
+
+/* Force desktop layout when desktop mode is detected on mobile */
+.force-desktop-layout .md\:hidden {
+  display: none !important;
+}
+
+.force-desktop-layout .md\:block {
+  display: block !important;
+}
+
+.force-desktop-layout .lg\:grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+.force-desktop-layout .lg\:gap-16 {
+  gap: 4rem !important;
+}
+
+.force-desktop-layout .lg\:flex {
+  display: flex !important;
+}
+
+.force-desktop-layout .lg\:hidden {
+  display: none !important;
+}
+
+.force-desktop-layout .lg\:block {
+  display: block !important;
+}
+
+.force-desktop-layout .lg\:text-left {
+  text-align: left !important;
+}
+
+.force-desktop-layout .lg\:text-6xl {
+  font-size: 3.75rem !important;
+  line-height: 1 !important;
+}
+
+.force-desktop-layout .lg\:mb-7 {
+  margin-bottom: 1.75rem !important;
+}
+
+.force-desktop-layout .lg\:justify-start {
+  justify-content: flex-start !important;
+}
+
+.force-desktop-layout .lg\:py-20 {
+  padding-top: 5rem !important;
+  padding-bottom: 5rem !important;
+}

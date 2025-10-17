@@ -2,21 +2,24 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" id="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="/attached_assets/generated_images/Simple_laptop_icon_favicon_aefc62f8.png" />
     
-    <!-- Desktop mode viewport adjustment -->
+    <!-- Desktop mode detection - must run before page render -->
     <script>
       (function() {
         // Check if desktop UA on narrow screen (desktop mode on mobile)
         const isDesktopUA = !/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-        const isNarrowScreen = window.innerWidth < 1024;
+        const screenWidth = window.screen?.width || window.innerWidth;
         
-        if (isDesktopUA && isNarrowScreen) {
-          // Adjust viewport for desktop layout on mobile device
-          const viewport = document.querySelector('meta[name="viewport"]');
+        // If desktop UA detected on narrow physical screen, enable desktop mode
+        if (isDesktopUA && screenWidth < 1024) {
+          // Add class to HTML element to force desktop layout
+          document.documentElement.classList.add('force-desktop-layout');
+          // Also update viewport for better scaling
+          const viewport = document.getElementById('viewport');
           if (viewport) {
-            viewport.setAttribute('content', 'width=1280, initial-scale=0.3, minimum-scale=0.1');
+            viewport.setAttribute('content', 'width=1280, initial-scale=0.25, user-scalable=yes');
           }
         }
       })();
