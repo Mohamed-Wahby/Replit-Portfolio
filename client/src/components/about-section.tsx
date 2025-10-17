@@ -62,10 +62,10 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               Passionate about creating scalable web applications and delivering exceptional user experiences. 
               With 10+ years of experience in modern technologies and fluency in German, English, and Arabic.
             </p>
-            <div className="flex space-x-4">
+            <div className="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
               <motion.button
                 onClick={() => setActiveTab("skills")}
-                className="bg-success hover:bg-green-600 px-6 py-3 rounded-lg font-medium transition-colors duration-200"
+                className="bg-success hover:bg-green-600 px-6 py-3 rounded-lg font-medium transition-colors duration-200 w-full sm:w-auto"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 data-testid="button-view-skills"
@@ -74,7 +74,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               </motion.button>
               <motion.button
                 onClick={() => setActiveTab("projects")}
-                className="bg-blue-accent hover:bg-blue-600 px-6 py-3 rounded-lg font-medium transition-colors duration-200"
+                className="bg-blue-accent hover:bg-blue-600 px-6 py-3 rounded-lg font-medium transition-colors duration-200 w-full sm:w-auto"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 data-testid="button-view-projects"
@@ -82,8 +82,17 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
                 View Projects
               </motion.button>
               <motion.button
+                onClick={() => setActiveTab("timeline")}
+                className="bg-purple-600 hover:bg-purple-700 px-6 py-3 rounded-lg font-medium transition-colors duration-200 w-full sm:w-auto"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                data-testid="button-view-history"
+              >
+                View History
+              </motion.button>
+              <motion.button
                 onClick={() => setActiveTab("contact")}
-                className="border border-white hover:bg-white hover:text-navy px-6 py-3 rounded-lg font-medium transition-all duration-200"
+                className="border border-white hover:bg-white hover:text-navy px-6 py-3 rounded-lg font-medium transition-all duration-200 w-full sm:w-auto"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 data-testid="button-get-in-touch"
