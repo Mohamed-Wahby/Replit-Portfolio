@@ -55,10 +55,10 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <h1 className="text-5xl lg:text-6xl font-bold mb-6" data-testid="text-hero-title">
+            <h1 className="text-5xl lg:text-6xl font-bold mb-6 text-center lg:text-left" data-testid="text-hero-title">
               Senior Full Stack <span className="text-blue-accent">Developer</span>
             </h1>
-            <p className="text-xl mb-8 text-gray-300 leading-relaxed" data-testid="text-hero-description">
+            <p className="text-xl mb-8 text-gray-300 leading-relaxed text-center lg:text-left" data-testid="text-hero-description">
               Passionate about creating scalable web applications and delivering exceptional user experiences. 
               With 10+ years of experience in modern technologies and fluency in German, English, and Arabic.
             </p>
