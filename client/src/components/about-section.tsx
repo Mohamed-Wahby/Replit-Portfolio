@@ -203,14 +203,6 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
                 Get In Touch
               </motion.button>
             </div>
-            
-            {/* Typing Animation - Desktop Only */}
-            <div className="hidden lg:block mt-8">
-              <div className="text-green-400 font-mono text-sm opacity-70 whitespace-pre">
-                {displayText}
-                <span className="animate-pulse">|</span>
-              </div>
-            </div>
           </motion.div>
           
           {/* Workspace Image - Hidden on Mobile */}
@@ -351,8 +343,8 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
           ))}
         </motion.div>
 
-        {/* Typing Animation - Mobile Only (after stats) */}
-        <div className="lg:hidden mt-8 text-center">
+        {/* Typing Animation (after stats) */}
+        <div className="mt-8 text-center">
           <div className="text-green-400 font-mono text-sm opacity-70 whitespace-pre">
             {displayText}
             <span className="animate-pulse">|</span>
