@@ -204,8 +204,8 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
               </motion.button>
             </div>
             
-            {/* Typing Animation */}
-            <div className="mt-8">
+            {/* Typing Animation - Desktop Only */}
+            <div className="hidden lg:block mt-8">
               <div className="text-green-400 font-mono text-sm opacity-70 whitespace-pre">
                 {displayText}
                 <span className="animate-pulse">|</span>
@@ -350,6 +350,14 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
             </div>
           ))}
         </motion.div>
+
+        {/* Typing Animation - Mobile Only (after stats) */}
+        <div className="lg:hidden mt-8 text-center">
+          <div className="text-green-400 font-mono text-sm opacity-70 whitespace-pre">
+            {displayText}
+            <span className="animate-pulse">|</span>
+          </div>
+        </div>
       </div>
     </section>
   );
