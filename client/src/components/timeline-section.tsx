@@ -58,24 +58,26 @@ export default function TimelineSection() {
   ];
 
   return (
-    <section className="min-h-screen bg-white py-20">
+    <section className="min-h-screen bg-white py-12 md:py-20">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          className="text-center mb-16"
+          className="text-center mb-10 md:mb-16"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-4xl font-bold text-navy mb-4" data-testid="text-timeline-title">Career Timeline</h2>
-          <p className="text-xl text-gray-600" data-testid="text-timeline-subtitle">My professional journey and key milestones</p>
+          <h2 className="text-3xl md:text-4xl font-bold text-navy mb-3 md:mb-4" data-testid="text-timeline-title">Career Timeline</h2>
+          <p className="text-lg md:text-xl text-gray-600" data-testid="text-timeline-subtitle">My professional journey and key milestones</p>
         </motion.div>
         
         <div className="relative">
-          {/* Timeline line */}
-          <div className="absolute left-1/2 transform -translate-x-1/2 w-1 bg-blue-accent h-full"></div>
+          {/* Timeline line - hidden on mobile, shown on md+ */}
+          <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 bg-blue-accent h-full"></div>
+          {/* Timeline line for mobile - left aligned */}
+          <div className="md:hidden absolute left-4 w-0.5 bg-blue-accent h-full"></div>
           
           {/* Timeline items */}
-          <div className="space-y-12">
+          <div className="space-y-8 md:space-y-12">
             {timelineItems.map((item, index) => (
               <motion.div
                 key={index}
@@ -84,8 +86,32 @@ export default function TimelineSection() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.2 }}
               >
+                {/* Mobile layout - all items aligned left */}
+                <div className="md:hidden flex items-start w-full pl-10">
+                  <div className={`absolute left-4 transform -translate-x-1/2 w-3 h-3 ${item.color} rounded-full border-2 border-white z-10`}></div>
+                  <motion.div
+                    className="bg-gray-50 p-4 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 w-full"
+                    whileHover={{ y: -2 }}
+                    data-testid={`card-timeline-${index}`}
+                  >
+                    <h3 className="text-lg font-semibold text-navy mb-2 leading-tight" data-testid={`text-timeline-title-${index}`}>
+                      {item.title}
+                    </h3>
+                    <p className={`text-sm font-medium mb-2 ${item.color === "bg-blue-accent" ? "text-blue-accent" : item.color === "bg-success" ? "text-success" : item.color === "bg-warning" ? "text-warning" : "text-gray-600"}`} data-testid={`text-timeline-company-${index}`}>
+                      {item.company}
+                    </p>
+                    <p className="text-sm text-gray-600 mb-3" data-testid={`text-timeline-period-${index}`}>
+                      {item.period}
+                    </p>
+                    <p className="text-sm text-gray-700 leading-relaxed" data-testid={`text-timeline-description-${index}`}>
+                      {item.description}
+                    </p>
+                  </motion.div>
+                </div>
+
+                {/* Desktop layout - alternating left/right */}
                 {item.side === "left" ? (
-                  <>
+                  <div className="hidden md:flex items-center w-full">
                     <div className="flex-1 pr-8 text-left">
                       <motion.div
                         className="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300"
@@ -108,9 +134,9 @@ export default function TimelineSection() {
                     </div>
                     <div className={`absolute left-1/2 transform -translate-x-1/2 w-4 h-4 ${item.color} rounded-full border-4 border-white`}></div>
                     <div className="flex-1 pl-8"></div>
-                  </>
+                  </div>
                 ) : (
-                  <>
+                  <div className="hidden md:flex items-center w-full">
                     <div className="flex-1 pr-8"></div>
                     <div className={`absolute left-1/2 transform -translate-x-1/2 w-4 h-4 ${item.color} rounded-full border-4 border-white`}></div>
                     <div className="flex-1 pl-8">
@@ -133,7 +159,7 @@ export default function TimelineSection() {
                         </p>
                       </motion.div>
                     </div>
-                  </>
+                  </div>
                 )}
               </motion.div>
             ))}

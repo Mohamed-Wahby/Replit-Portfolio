@@ -114,13 +114,13 @@ export default function ProjectsSection() {
         </motion.div>
         
         {/* Project Filter */}
-        <div className="flex justify-center mb-12">
-          <div className="flex space-x-4 bg-gray-100 p-2 rounded-lg">
+        <div className="flex justify-center mb-8 md:mb-12 px-2">
+          <div className="flex flex-wrap justify-center gap-2 md:gap-0 md:space-x-4 bg-gray-100 p-2 rounded-lg w-full md:w-auto">
             {filters.map((filter) => (
               <motion.button
                 key={filter.id}
                 onClick={() => setActiveFilter(filter.id)}
-                className={`px-4 py-2 rounded-md text-sm font-medium transition-colors duration-200 ${
+                className={`px-3 md:px-4 py-2 rounded-md text-xs md:text-sm font-medium transition-colors duration-200 ${
                   activeFilter === filter.id
                     ? "bg-blue-accent text-white"
                     : "text-gray-600 hover:text-gray-800"
@@ -137,7 +137,7 @@ export default function ProjectsSection() {
         
         {/* Projects Grid */}
         <motion.div
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"
           layout
         >
           {filteredProjects.map((project, index) => (
@@ -154,21 +154,21 @@ export default function ProjectsSection() {
               <img 
                 src={project.image} 
                 alt={project.title}
-                className="w-full h-48 object-cover"
+                className="w-full h-40 md:h-48 object-cover"
                 data-testid={`img-project-${index}`}
               />
-              <div className="p-6">
-                <h3 className="text-xl font-semibold text-navy mb-2" data-testid={`text-project-title-${index}`}>
+              <div className="p-4 md:p-6">
+                <h3 className="text-lg md:text-xl font-semibold text-navy mb-2 leading-tight" data-testid={`text-project-title-${index}`}>
                   {project.title}
                 </h3>
-                <p className="text-gray-600 mb-4" data-testid={`text-project-description-${index}`}>
+                <p className="text-sm md:text-base text-gray-600 mb-3 md:mb-4 leading-relaxed" data-testid={`text-project-description-${index}`}>
                   {project.description}
                 </p>
-                <div className="flex flex-wrap gap-2 mb-4">
+                <div className="flex flex-wrap gap-1.5 md:gap-2 mb-3 md:mb-4">
                   {project.tags.map((tag, tagIndex) => (
                     <span
                       key={tagIndex}
-                      className={`px-3 py-1 text-xs rounded-full ${tagColors[tag as keyof typeof tagColors] || "bg-gray-100 text-gray-800"}`}
+                      className={`px-2 md:px-3 py-0.5 md:py-1 text-xs rounded-full ${tagColors[tag as keyof typeof tagColors] || "bg-gray-100 text-gray-800"}`}
                       data-testid={`tag-project-${index}-${tagIndex}`}
                     >
                       {tag}
@@ -181,7 +181,7 @@ export default function ProjectsSection() {
                       href={project.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-blue-accent hover:text-blue-600 font-medium flex items-center"
+                      className="text-blue-accent hover:text-blue-600 text-sm md:text-base font-medium flex items-center"
                       whileHover={{ scale: 1.05 }}
                       data-testid={`link-project-demo-${index}`}
                     >
