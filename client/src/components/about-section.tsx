@@ -218,7 +218,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
         
         {/* Personal Info Section - Desktop Only */}
         <motion.div
-          className="hidden lg:block mt-20 bg-gradient-to-r from-blue-accent/20 to-purple-600/20 backdrop-blur-sm rounded-2xl p-8 border border-white/20 shadow-2xl"
+          className="hidden lg:block mt-12 bg-gradient-to-r from-blue-accent/20 to-purple-600/20 backdrop-blur-sm rounded-2xl p-8 border border-white/20 shadow-2xl"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
