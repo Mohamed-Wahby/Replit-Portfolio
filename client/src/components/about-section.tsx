@@ -10,7 +10,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
   const stats = [
     { value: "18+", label: "Projects Completed", color: "text-blue-accent" },
     { value: "10+", label: "Years of Experience", color: "text-success" },
-    { value: "6+", label: "Happy Clients", color: "text-warning" },
+    { value: "6+", label: "Satisfied Clients", color: "text-warning" },
     { value: "15+", label: "Technologies", color: "text-blue-accent" },
   ];
 
