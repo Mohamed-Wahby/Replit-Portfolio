@@ -48,17 +48,17 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
     <section className="min-h-screen bg-gradient-to-br from-navy to-navy-light text-white relative overflow-hidden">
 
       
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <h1 className="text-5xl lg:text-6xl font-bold mb-6 text-center lg:text-left" data-testid="text-hero-title">
+            <h1 className="text-5xl lg:text-6xl font-bold mb-5 text-center lg:text-left" data-testid="text-hero-title">
               Senior Full Stack <span className="text-blue-accent">Developer</span>
             </h1>
-            <p className="text-xl mb-8 text-gray-300 leading-relaxed text-center lg:text-left" data-testid="text-hero-description">
+            <p className="text-xl mb-6 lg:mb-7 text-gray-300 leading-relaxed text-center lg:text-left" data-testid="text-hero-description">
               Passionate about creating scalable web applications and delivering exceptional user experiences. 
               With 10+ years of experience in modern technologies and fluency in German, English, and Arabic.
             </p>
@@ -218,12 +218,12 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
         
         {/* Personal Info Section - Desktop Only */}
         <motion.div
-          className="hidden lg:block mt-12 bg-gradient-to-r from-blue-accent/20 to-purple-600/20 backdrop-blur-sm rounded-2xl p-8 border border-white/20 shadow-2xl"
+          className="hidden lg:block mt-10 bg-gradient-to-r from-blue-accent/20 to-purple-600/20 backdrop-blur-sm rounded-2xl p-8 border border-white/20 shadow-2xl"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
-          <div className="flex flex-col items-center mb-8">
+          <div className="flex flex-col items-center mb-7">
             <motion.div
               className="rounded-xl border-4 border-white/30 shadow-lg mb-4 overflow-hidden"
               style={{ width: '97px', height: '117px' }}
@@ -320,7 +320,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
 
         {/* Stats Section */}
         <motion.div
-          className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12"
+          className="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8 mt-10"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.5 }}
@@ -344,7 +344,7 @@ export default function AboutSection({ setActiveTab }: AboutSectionProps) {
         </motion.div>
 
         {/* Typing Animation (after stats) */}
-        <div className="mt-8 text-center">
+        <div className="mt-6 lg:mt-8 text-center">
           <div className="text-green-400 font-mono text-sm opacity-70 whitespace-pre">
             {displayText}
             <span className="animate-pulse">|</span>
