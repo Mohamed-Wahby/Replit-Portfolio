@@ -93,13 +93,15 @@ export default function ContactSection({ setActiveTab }: ContactSectionProps) {
       icon: Mail,
       label: "Email",
       value: "m.wahby26@gmail.com",
-      color: "bg-blue-accent"
+      color: "bg-blue-accent",
+      href: "mailto:m.wahby26@gmail.com"
     },
     {
       icon: Phone,
       label: "Phone",
       value: "+201000925549",
-      color: "bg-success"
+      color: "bg-success",
+      href: "tel:+201000925549"
     },
   ];
 
@@ -143,7 +145,14 @@ export default function ContactSection({ setActiveTab }: ContactSectionProps) {
               {contactInfo.map((info, index) => {
                 const Icon = info.icon;
                 return (
-                  <div key={index} className="flex items-center">
+                  <motion.a
+                    key={index}
+                    href={info.href}
+                    className="flex items-center p-4 bg-white bg-opacity-10 rounded-lg hover:bg-opacity-20 transition-all duration-200 cursor-pointer border border-transparent hover:border-white hover:border-opacity-30"
+                    whileHover={{ scale: 1.02, x: 5 }}
+                    whileTap={{ scale: 0.98 }}
+                    data-testid={`link-contact-${index}`}
+                  >
                     <div className={`${info.color} p-3 rounded-lg mr-4`}>
                       <Icon size={20} className="text-white" />
                     </div>
@@ -151,7 +160,7 @@ export default function ContactSection({ setActiveTab }: ContactSectionProps) {
                       <p className="font-medium" data-testid={`text-contact-label-${index}`}>{info.label}</p>
                       <p className="text-gray-300" data-testid={`text-contact-value-${index}`}>{info.value}</p>
                     </div>
-                  </div>
+                  </motion.a>
                 );
               })}
             </div>
