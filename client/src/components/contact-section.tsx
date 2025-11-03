@@ -272,7 +272,7 @@ export default function ContactSection({ setActiveTab }: ContactSectionProps) {
         {/* Mobile Home Button - Bottom */}
         <motion.button
           onClick={() => setActiveTab("about")}
-          className="md:hidden flex items-center gap-2 text-white hover:text-blue-300 mt-12 font-medium mx-auto"
+          className="md:hidden flex items-center gap-2 text-white hover:text-blue-300 mt-6 font-medium"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
           data-testid="button-home-mobile-bottom"

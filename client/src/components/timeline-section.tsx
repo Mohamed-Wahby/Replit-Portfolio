@@ -185,7 +185,7 @@ export default function TimelineSection({ setActiveTab }: TimelineSectionProps) 
         {/* Mobile Home Button - Bottom */}
         <motion.button
           onClick={() => setActiveTab("about")}
-          className="md:hidden flex items-center gap-2 text-navy hover:text-blue-accent mt-12 font-medium mx-auto"
+          className="md:hidden flex items-center gap-2 text-navy hover:text-blue-accent mt-6 font-medium"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
           data-testid="button-home-mobile-bottom"
