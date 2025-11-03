@@ -106,7 +106,7 @@ export default function ContactSection({ setActiveTab }: ContactSectionProps) {
   ];
 
   const socialLinks = [
-    { name: "LinkedIn", url: "https://www.linkedin.com/in/m-wahby", icon: "💼", color: "bg-[#0073B1] hover:bg-[#005582]" },
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/m-wahby", icon: "💼", color: "bg-transparent hover:bg-white hover:bg-opacity-10" },
   ];
 
   return (
