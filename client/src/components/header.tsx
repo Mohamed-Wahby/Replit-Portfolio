@@ -21,7 +21,6 @@ export default function Header({ activeTab, setActiveTab }: HeaderProps) {
   const handleTabClick = (tabId: string) => {
     setActiveTab(tabId);
     setMobileMenuOpen(false);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (

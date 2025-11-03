@@ -10,16 +10,21 @@ import Footer from "@/components/footer";
 export default function Home() {
   const [activeTab, setActiveTab] = useState("about");
 
+  const handleTabChange = (tab: string) => {
+    setActiveTab(tab);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
     <div className="font-inter bg-gray-light text-navy">
-      <Header activeTab={activeTab} setActiveTab={setActiveTab} />
+      <Header activeTab={activeTab} setActiveTab={handleTabChange} />
       
       <main className="pt-16">
-        {activeTab === "about" && <AboutSection setActiveTab={setActiveTab} />}
-        {activeTab === "timeline" && <TimelineSection setActiveTab={setActiveTab} />}
-        {activeTab === "skills" && <SkillsSection setActiveTab={setActiveTab} />}
-        {activeTab === "projects" && <ProjectsSection setActiveTab={setActiveTab} />}
-        {activeTab === "contact" && <ContactSection setActiveTab={setActiveTab} />}
+        {activeTab === "about" && <AboutSection setActiveTab={handleTabChange} />}
+        {activeTab === "timeline" && <TimelineSection setActiveTab={handleTabChange} />}
+        {activeTab === "skills" && <SkillsSection setActiveTab={handleTabChange} />}
+        {activeTab === "projects" && <ProjectsSection setActiveTab={handleTabChange} />}
+        {activeTab === "contact" && <ContactSection setActiveTab={handleTabChange} />}
       </main>
       
       <Footer />
